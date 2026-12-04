@@ -16,7 +16,11 @@ import {
 } from "../public/data";
 import { geoData, getLocation, settingZipCodePlaceholder } from "./geoLocation";
 import { translations } from "/public/translations";
-import { twoStepiti } from "./itiTelInput";
+import {
+  twoStepiti,
+  isPhoneInputHidden,
+  keepPhoneInputVisible,
+} from "./itiTelInput";
 import { newDomain } from "./fetchingDomain";
 import { getUrlParameter, getTestUserParams } from "./params";
 import { goToRegister } from "./regTest";
@@ -101,6 +105,7 @@ const isPhoneOnlyMode =
   PHONE_ONLY_COUNTRIES.includes(geoData.countryCode) || hideEmail;
 
 if (isPhoneOnlyMode) {
+  keepPhoneInputVisible();
   document.querySelector(".two-step-email-wrapper")?.classList.add("hidden");
   document
     .querySelector(".two-step-step2-title-default")
@@ -546,16 +551,24 @@ if (twoStepFormSecondStep) {
   const ERROR_COLOR = "#ff5530";
 
   const validateInputs = (validColor, invalidColor) => {
+    // Телефон скрыт (гео нет в SMS-списке ГБ) — шаг проходится по почте и паролю.
+    // Пока решения нет, телефон остаётся в списке полей: пустой, он держит кнопку.
+    const phoneHidden = isPhoneInputHidden();
     const fields = isPhoneOnlyMode
       ? [
           { input: twoStepFormPhoneInput, isValid: isPhoneFieldValid() },
           { input: twoStepFormPasswordInput, isValid: isPasswordFieldValid() },
         ]
-      : [
-          { input: twoStepFormPhoneInput, isValid: isPhoneFieldValid() },
-          { input: twoStepFormEmailInput, isValid: isEmailFieldValid() },
-          { input: twoStepFormPasswordInput, isValid: isPasswordFieldValid() },
-        ];
+      : phoneHidden
+        ? [
+            { input: twoStepFormEmailInput, isValid: isEmailFieldValid() },
+            { input: twoStepFormPasswordInput, isValid: isPasswordFieldValid() },
+          ]
+        : [
+            { input: twoStepFormPhoneInput, isValid: isPhoneFieldValid() },
+            { input: twoStepFormEmailInput, isValid: isEmailFieldValid() },
+            { input: twoStepFormPasswordInput, isValid: isPasswordFieldValid() },
+          ];
 
     let validCount = 0;
     fields.forEach(({ input, isValid }) => {
@@ -588,7 +601,7 @@ if (twoStepFormSecondStep) {
     if (percentage === 100) {
       const dialCode = twoStepiti.getSelectedCountryData().dialCode;
       const sanitizedPhone = twoStepFormPhoneInput.value.replace(/\D/g, "");
-      twoStepFormData.phone = `${dialCode}${sanitizedPhone}`;
+      twoStepFormData.phone = phoneHidden ? "" : `${dialCode}${sanitizedPhone}`;
       twoStepFormData.password = twoStepFormPasswordInput.value;
 
       if (!isPhoneOnlyMode) {
@@ -632,6 +645,12 @@ if (twoStepFormSecondStep) {
     syncPhoneGuardData();
     twoStepFormPhoneInput.style.color = "#8726FF";
     validateInputs("#4ED937", "#8726FF");
+  });
+  // Решение по телефону пришло, когда игрок уже заполняет шаг, — пересчитываем кнопку.
+  window.addEventListener("phoneInput:decided", () => {
+    if (twoStepFormEmailInput?.value || twoStepFormPasswordInput.value) {
+      validateInputs("#4ED937", "#8726FF");
+    }
   });
 
   // Вердикт IPQS прилетел асинхронно → снять спиннер и пересчитать кнопку/рамку.
