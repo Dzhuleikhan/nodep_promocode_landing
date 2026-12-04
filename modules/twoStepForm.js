@@ -1,7 +1,7 @@
 import { countryFlags } from "../public/data";
 import { geoData, settingZipCodePlaceholder } from "./geoLocation";
 import { translations } from "/public/translations";
-import { twoStepiti } from "./itiTelInput";
+import { twoStepiti, isPhoneInputHidden } from "./itiTelInput";
 import { newDomain } from "./fetchingDomain";
 import { getUrlParameter, getTestUserParams } from "./params";
 import { goToRegister } from "./regTest";
@@ -1413,8 +1413,10 @@ if (twoStepFormFourthStep) {
 
   const inputValidations1 = [
     {
+      // Телефон скрыт (гео нет в SMS-списке ГБ) — шаг проходится по адресу.
+      // Пока решения нет, телефон остаётся обязательным: пустой, он держит кнопку.
       input: twoStepPhoneInput,
-      condition: () => isPhoneFieldValid(),
+      condition: () => isPhoneInputHidden() || isPhoneFieldValid(),
     },
     { input: twoStepCityInput, condition: (value) => value !== "" },
     { input: twoStepStreetInput, condition: (value) => value !== "" },
@@ -1456,6 +1458,7 @@ if (twoStepFormFourthStep) {
   );
 
   const validateInputs1 = (validColor, invalidColor) => {
+    const phoneHidden = isPhoneInputHidden();
     let validCount = 0;
     const totalInputs = inputValidations1.length;
 
@@ -1512,7 +1515,7 @@ if (twoStepFormFourthStep) {
         twoStepApartmentInput.value,
       );
       twoStepFormData.zipCode = validateStringInput(twoStepZipcodeInput.value);
-      twoStepFormData.phone = fullPhoneNumber;
+      twoStepFormData.phone = phoneHidden ? "" : fullPhoneNumber;
     } else {
       submitBtn.disabled = true;
     }
@@ -1527,6 +1530,18 @@ if (twoStepFormFourthStep) {
       // Поля с liveInvalid оставляем с цветом от валидации — не гасим красный.
       if (!liveInvalid && !keepColor) input.style.color = "#8726FF";
     });
+  });
+
+  // Решение по телефону пришло, когда игрок уже заполняет шаг, — пересчитываем кнопку.
+  window.addEventListener("phoneInput:decided", () => {
+    if (
+      twoStepCityInput.value ||
+      twoStepStreetInput.value ||
+      twoStepHouseInput.value ||
+      twoStepZipcodeInput.value
+    ) {
+      validateInputs1("#4ED937", "#8726FF");
+    }
   });
 
   // Тултип-hint индекса: тап на мобилке (на десктопе — hover через CSS).
