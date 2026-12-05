@@ -18,6 +18,7 @@ import { translations } from "/public/translations";
 import { geoData, settingZipCodePlaceholder } from "./geoLocation";
 import {
   twoStepiti,
+  isPhoneInputHidden,
   getMaxDigitsForCountry,
   stripDuplicatedDialCode,
   stripTrunkPrefix,
@@ -1427,7 +1428,10 @@ if (twoStepFormFourthStep) {
   const phoneSpinnerEl = document.querySelector(".two-step-phone-spinner");
   const updatePhoneSpinner = () => {
     if (!phoneSpinnerEl) return;
-    phoneSpinnerEl.classList.toggle("hidden", !isPhoneChecking());
+    phoneSpinnerEl.classList.toggle(
+      "hidden",
+      isPhoneInputHidden() || !isPhoneChecking(),
+    );
   };
 
   // Сообщение «номер нельзя использовать» — только при однозначном «занят».
@@ -1436,6 +1440,7 @@ if (twoStepFormFourthStep) {
     if (!phoneAlertEl) return;
     const st = getPhoneStatus(phoneE164());
     const taken =
+      !isPhoneInputHidden() &&
       twoStepiti.isValidNumber() &&
       st &&
       !st.pending &&
@@ -1521,8 +1526,15 @@ if (twoStepFormFourthStep) {
   );
 
   const validateInputs1 = (validColor, invalidColor) => {
+    // Телефон скрыт (гео нет в SMS-списке ГБ) — шаг 4 проходится по адресу,
+    // в регистрацию уходит phone="". Пока решения нет, телефон остаётся в
+    // списке полей: пустой, он держит кнопку.
+    const phoneHidden = isPhoneInputHidden();
+    const fields = phoneHidden
+      ? inputValidations1.filter(({ input }) => input !== twoStepPhoneInput)
+      : inputValidations1;
     let validCount = 0;
-    const totalInputs = inputValidations1.length;
+    const totalInputs = fields.length;
 
     let twoStepCode = twoStepiti.getSelectedCountryData().dialCode;
     let twoStepPhoneNumber = twoStepPhoneInput.value.trim();
@@ -1531,7 +1543,7 @@ if (twoStepFormFourthStep) {
     let fullPhoneNumber = `${twoStepCode}${sanitizedPhoneNumber}`;
 
     // Validate each input
-    inputValidations1.forEach(({ input, condition, liveInvalid, keepColor }) => {
+    fields.forEach(({ input, condition, liveInvalid, keepColor }) => {
       const value = input.value.trim();
       const isValid = condition(value); // Check validity
       if (keepColor) {
@@ -1573,7 +1585,12 @@ if (twoStepFormFourthStep) {
       twoStepFormData.houseNumber = validateStringInput(twoStepHouseInput.value);
       twoStepFormData.apartment = validateStringInput(twoStepApartmentInput.value);
       twoStepFormData.zipCode = validateStringInput(twoStepZipcodeInput.value);
-      if (twoStepPhoneInput.value.trim() !== "" && twoStepiti.isValidNumber()) {
+      if (phoneHidden) {
+        twoStepFormData.phone = "";
+      } else if (
+        twoStepPhoneInput.value.trim() !== "" &&
+        twoStepiti.isValidNumber()
+      ) {
         twoStepFormData.phone = fullPhoneNumber;
       }
     } else {
@@ -1601,6 +1618,13 @@ if (twoStepFormFourthStep) {
 
   // IPQS: держим data-pg-e164/country актуальными при любом изменении номера.
   twoStepPhoneInput.addEventListener("input", syncPhoneGuardData);
+
+  // Решение по телефону пришло, когда игрок уже заполняет шаг 4, — пересчитываем кнопку.
+  window.addEventListener("phoneInput:decided", () => {
+    if (inputValidations1.some(({ input }) => input.value)) {
+      validateInputs1("#4ED937", "#8726FF");
+    }
+  });
 
   // Телефон: на blur запускаем IPQS (через сниппет) + проверку занятости,
   // на вердикт — пересчёт кнопки/алерта.
@@ -1764,7 +1788,8 @@ twoStepFormMain.addEventListener("submit", async (e) => {
   // (fail-open пустил дальше), добиваем здесь. Занят → не регистрируем, показываем
   // алерт. Любая ошибка/таймаут → fail-open (backstop — бэкенд register отбивает дубли).
   // twoStepFormData.phone тут = `${dialCode}${digits}` без `+` → для API добавляем `+`.
-  if (twoStepFormData.phone) {
+  // Телефон скрыт — проверять нечего, сабмит не держим.
+  if (twoStepFormData.phone && !isPhoneInputHidden()) {
     const e164 = `+${twoStepFormData.phone}`;
     const st = getPhoneStatus(e164);
     const definitive =
