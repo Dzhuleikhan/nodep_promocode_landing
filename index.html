@@ -7,6 +7,7 @@
     <!-- CSS, JS и шрифты сборки (Vite ставит им crossorigin) -->
     <link rel="preconnect" href="https://landing-res.b-cdn.net" crossorigin />
     <link rel="preconnect" href="https://3344112-img.b-cdn.net" />
+    <link rel="preload" href="%BASE_URL%fonts/DelaGothicOne-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <title data-translate="pageTitle">🎁 Your bonus is ready - Goldbet</title>
     <!-- Гео-запрос стартует сразу, параллельно с загрузкой бандла; geoLocation.js забирает этот промис -->
     <script>
@@ -123,7 +124,7 @@
       data-pg-phone-selector="[data-pg='phone']"
     ></script>
   </head>
-  <body class="bg-[#251309] overscroll-none">
+  <body class="bg-[#12040a] overscroll-none">
     <div class="wrapper w-full h-full min-w-[320px] overflow-hidden">
       <header
         class="py-[29px] max-[1200px]:py-[13px] absolute leading-0 top-0 w-full z-[500]"
@@ -181,113 +182,201 @@
         </div>
       </header>
       <main>
-        <section id="hero" class="w-full relative overflow-hidden">
+        <section id="hero" class="ny-hero w-full relative overflow-hidden">
+          <div class="ny-hero-bg" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/palace-wall-m.webp" />
+              <img
+                class="ny-wall"
+                width="1920"
+                height="640"
+                decoding="async"
+                src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/palace-wall.webp"
+                alt=""
+              />
+            </picture>
+            <div class="ny-wall-shade"></div>
+            <div class="ny-snowfall"><div class="ny-snowfall-track"></div></div>
+            <picture>
+              <source media="(max-width: 992px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snow-roof-m.svg" />
+              <img
+                class="ny-roof"
+                width="1936"
+                height="73"
+                decoding="async"
+                src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snow-roof-d-v2.svg"
+                alt=""
+              />
+            </picture>
+            <img
+              class="ny-ground"
+              width="1920"
+              height="130"
+              decoding="async"
+              src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snow-ground-d-v2.svg"
+              alt=""
+            />
+          </div>
+          <div class="ny-stage" dir="ltr" aria-hidden="true">
+            <div class="ny-firecrackers">
+              <span class="ny-firecrackers-cord"></span>
+              <img
+                width="206"
+                height="179"
+                decoding="async"
+                src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/firecrackers.webp"
+                alt=""
+              />
+            </div>
+            <img class="ny-flake ny-flake-1" width="13" height="13" decoding="async" src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snowflake.svg" alt="" />
+            <img class="ny-flake ny-flake-2" width="13" height="13" decoding="async" src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snowflake.svg" alt="" />
+            <img class="ny-flake ny-flake-3" width="13" height="13" decoding="async" src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snowflake.svg" alt="" />
+            <div class="ny-scene">
+              <picture>
+                <source media="(max-width: 992px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/hero-halo-m.svg" />
+                <img
+                  class="ny-halo"
+                  width="620"
+                  height="560"
+                  decoding="async"
+                  src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/hero-halo-d-v2.svg"
+                  alt=""
+                />
+              </picture>
+              <img
+                class="ny-firework"
+                width="560"
+                height="523"
+                decoding="async"
+                src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/firework.webp"
+                alt=""
+              />
+              <picture>
+                <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/lion-mask-m.webp" />
+                <img
+                  class="ny-lion"
+                  width="440"
+                  height="392"
+                  fetchpriority="high"
+                  decoding="async"
+                  src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/lion-mask.webp"
+                  alt=""
+                />
+              </picture>
+              <picture>
+                <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/lucky-new-year-logo-m.webp" />
+                <img
+                  class="ny-logo"
+                  width="372"
+                  height="206"
+                  decoding="async"
+                  src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/lucky-new-year-logo.webp"
+                  alt=""
+                />
+              </picture>
+              <div class="ny-gem ny-gem-q">
+                <picture>
+                  <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/gem-q-m.webp" />
+                  <img
+                    width="140"
+                    height="129"
+                    decoding="async"
+                    src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/gem-q.webp"
+                    alt=""
+                  />
+                </picture>
+              </div>
+              <div class="ny-gem ny-gem-a">
+                <picture>
+                  <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/gem-a-m.webp" />
+                  <img
+                    width="140"
+                    height="125"
+                    decoding="async"
+                    src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/gem-a.webp"
+                    alt=""
+                  />
+                </picture>
+              </div>
+            </div>
+            <div class="ny-gem ny-gem-k">
+              <picture>
+                <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/gem-k-m.webp" />
+                <img
+                  width="181"
+                  height="178"
+                  decoding="async"
+                  src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/gem-k.webp"
+                  alt=""
+                />
+              </picture>
+            </div>
+          </div>
           <!-- container -->
-          <div
-            class="max-w-[1140px] max-[576px]:pb-[30px] max-[992px]:pt-[90px] px-[14px] mx-auto pb-[155px] relative pt-[170px]"
-          >
-            <!-- inner -->
-            <div class="relative z-20">
-              <div
-                class="hero-info-inner max-[992px]:flex max-[992px]:flex-col max-[992px]:items-center max-[992px]:text-center"
+          <div class="ny-hero-container max-w-[1140px] px-[15px] mx-auto relative z-20">
+            <!-- Английский текст сразу в HTML и резерв высоты на мобиле: раньше h1/p были пустыми -->
+            <!-- до отработки JS, и hero-картинка под ними прыгала (CLS ~0.15) -->
+            <div class="ny-copy">
+              <h1
+                data-translate="heroTitle"
+                class="hero-title ny-title uppercase max-[576px]:min-h-[4lh]"
               >
-                <div class="wager-badge">
-                  <div class="wager-badge-inner">
-                    <p class="wager-badge-amount" data-text="20X">20X</p>
-                    <p class="wager-badge-text" data-translate="lowWager">
-                      Low wager!
-                    </p>
-                  </div>
-                </div>
-                <!-- Английский текст сразу в HTML и резерв высоты на мобиле: раньше h1/p были пустыми -->
-                <!-- до отработки JS, и hero-картинка под ними прыгала (CLS ~0.15) -->
-                <h1
-                  data-translate="heroTitle"
-                  class="hero-title text-[48px] uppercase hero-title max-[350px]:text-[24px] max-[576px]:text-[28px] max-[576px]:min-h-[3lh] gilroy font-black hero-title leading-[112%] text-white"
-                >
-                  claim your bonus <br/> <span><i class="actual-spin-amount">100</i> free spins</span> <br/> in <span>monkey heist</span>
-                </h1>
-                <p
-                  data-translate="heroSubtitle"
-                  class="hero-subtitle max-[350px]:text-[20px] text-white max-w-[459px] max-[576px]:text-[24px] max-[576px]:min-h-[2lh] max-[576px]:mt-2 mt-[14px] font-bold gilroy text-[28px] leading-[143%]"
-                >
-                  +<span class="two-step-bonus-percent">100%</span> up to <span class='bonus-total-amount'>5.000</span> <span class='bonus-currency-symbol'>USD</span> & <span class="two-step-bonus-spins">200FS</span> Free Spins With your 1st deposit
-                </p>
+                claim your bonus <br/> <span><i class="actual-spin-amount">100</i> free spins</span> <br/> in <span>monkey heist</span>
+              </h1>
+              <p
+                data-translate="heroSubtitle"
+                class="hero-subtitle ny-subtitle max-[576px]:min-h-[2lh]"
+              >
+                +<span class="two-step-bonus-percent">100%</span> up to <span class='bonus-total-amount'>5.000</span> <span class='bonus-currency-symbol'>USD</span> & <span class="two-step-bonus-spins">200FS</span> Free Spins With your 1st deposit
+              </p>
+              <div class="ny-btn-wrap">
                 <button
                   data-translate="heroBtn"
                   data-promocode=""
-                  class="hero-modal-open-btn cursor-pointer hero-btn rounded-[36px] max-[576px]:py-5 max-[992px]:mt-4 text-[#0f0f0f] mt-10 text-2xl font-black uppercase leading-none py-6 px-16 max-[350px]:px-4 max-[350px]:w-full"
+                  class="hero-modal-open-btn cursor-pointer hero-btn uppercase"
                 >
                   GET BONUS
                 </button>
               </div>
             </div>
-            <picture>
-              <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/monkeyHeist/hero-img-m.webp" />
-              <img
-                dir="ltr"
-                class="absolute hero-img left-[535px] rtl:left-0 max-[992px]:rtl:left-[25%] max-w-[460px] max-[576px]:max-w-[280px] top-1/2 -translate-y-[40%] max-[992px]:max-w-[300px] max-[992px]:left-1/2 max-[992px]:-translate-x-1/2 max-[992px]:translate-y-0 max-[992px]:top-auto max-[992px]:bottom-[230px] max-[576px]:relative max-[576px]:bottom-auto"
-                width="460"
-                height="472"
-                fetchpriority="high"
-                src="https://3344112-img.b-cdn.net/graphic/landings/monkeyHeist/hero-img.webp"
-                alt="Monkey Heist"
-              />
-            </picture>
-            <picture>
-              <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/monkeyHeist/money-bands-m.webp" />
-              <img
-                class="absolute -left-[500px] bottom-0 max-[1500px]:-left-[300px] max-[1200px]:-left-[200px] max-[576px]:max-w-[220px] max-[576px]:-left-[150px] max-[576px]:bottom-[30%]"
-                width="335"
-                height="298"
-                src="https://3344112-img.b-cdn.net/graphic/landings/monkeyHeist/money-bands.webp"
-                alt="Money Bands"
-              />
-            </picture>
-            <img
-              class="absolute -right-[200px] bottom-0 max-[1200px]:-right-[100px] max-[576px]:max-w-[180px]"
-              width="214"
-              height="495"
-              src="https://3344112-img.b-cdn.net/graphic/landings/monkeyHeist/rock.webp"
-              alt="Rock"
-            />
-            <img
-              class="absolute left-1/2 top-[50px] max-[992px]:left-0 max-[992px]:top-[200px] max-[576px]:top-[80%] max-[576px]:-left-[50px]"
-              width="149"
-              height="117"
-              src="https://3344112-img.b-cdn.net/graphic/landings/monkeyHeist/money-pack.webp"
-              alt="Money pack"
-            />
           </div>
         </section>
         <!-- container -->
-        <div
-          class="max-w-[1110px] mx-auto relative max-[576px]:top-0 -top-[40px] z-[20]"
-        >
-          <div
-            class="bg-[#1C6765] relative border-2 border-[#ce7237] max-[576px]:border-r-0 max-[576px]:border-l-0 max-[576px]:rounded-none rounded-3xl py-6 px-12 max-[576px]:px-[40px]"
-          >
+        <div class="ny-steps-container max-w-[1110px] mx-auto relative z-[20]">
+          <div class="ny-steps relative">
+            <picture>
+              <source media="(max-width: 576px)" srcset="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snow-steps-m.svg" />
+              <img
+                class="ny-steps-snow"
+                width="1128"
+                height="73"
+                decoding="async"
+                src="https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snow-steps-d-v2.svg"
+                alt=""
+                aria-hidden="true"
+              />
+            </picture>
             <div class="step-slider" dir="ltr">
               <div class="swiper-wrapper">
                 <div class="swiper-slide">
                   <div
-                    class="flex gap-[30px] max-[576px]:gap-[15px] max-w-[320px] max-[576px]:max-w-none max-[576px]:mx-auto max-[576px]:items-center"
+                    class="ny-step flex max-[576px]:mx-auto items-center"
                   >
                     <p
-                      class="text-[90px] max-[350px]:text-[70px] leading-none min-w-max text-[#FFAE0C] font-[saira] steps-number uppercase"
+                      class="steps-number ny-step-number"
                     >
                       1
                     </p>
-                    <div class="space-y-[10px]">
+                    <div class="ny-step-body">
                       <p
                         data-translate="slideStep1Title"
-                        class="text-2xl max-[350px]:text-[16px] max-[576px]:text-[20px] font-black font-[raleway] text-[#f0f0f0]"
+                        class="ny-step-title uppercase"
                       >
                         REGISTER
                       </p>
                       <p
                         data-translate="slideStep1Text"
-                        class="text-[15px] max-[350px]:text-[12px] leading-[140%] text-[#f0f0f0] opacity-70 font-[raleway]"
+                        class="ny-step-text"
                       >
                         Click "Play Now" and enter your email and password.
                       </p>
@@ -296,23 +385,23 @@
                 </div>
                 <div class="swiper-slide">
                   <div
-                    class="flex gap-[30px] max-[576px]:gap-[15px] max-w-[320px] max-[576px]:max-w-none max-[576px]:mx-auto max-[576px]:items-center"
+                    class="ny-step flex max-[576px]:mx-auto items-center"
                   >
                     <p
-                      class="text-[90px] max-[350px]:text-[70px] leading-none min-w-max text-[#FFAE0C] font-[saira] steps-number uppercase"
+                      class="steps-number ny-step-number"
                     >
                       2
                     </p>
-                    <div class="space-y-[10px]">
+                    <div class="ny-step-body">
                       <p
                         data-translate="slideStep2Title"
-                        class="text-2xl max-[350px]:text-[16px] max-[576px]:text-[20px] font-black font-[raleway] text-[#f0f0f0]"
+                        class="ny-step-title uppercase"
                       >
                         MAKE A DEPOSIT
                       </p>
                       <p
                         data-translate="slideStep2Text"
-                        class="text-[15px] max-[350px]:text-[12px] leading-[140%] text-[#f0f0f0] opacity-70 font-[raleway]"
+                        class="ny-step-text"
                       >
                         Choose your preferred payment method and make a deposit.
                       </p>
@@ -321,23 +410,23 @@
                 </div>
                 <div class="swiper-slide">
                   <div
-                    class="flex gap-[30px] max-[576px]:gap-[15px] max-w-[320px] max-[576px]:max-w-none max-[576px]:mx-auto max-[576px]:items-center"
+                    class="ny-step flex max-[576px]:mx-auto items-center"
                   >
                     <p
-                      class="text-[90px] max-[350px]:text-[70px] leading-none min-w-max text-[#FFAE0C] font-[saira] steps-number uppercase"
+                      class="steps-number ny-step-number"
                     >
                       3
                     </p>
-                    <div class="space-y-[10px]">
+                    <div class="ny-step-body">
                       <p
                         data-translate="slideStep3Title"
-                        class="text-2xl max-[350px]:text-[16px] max-[576px]:text-[20px] font-black font-[raleway] text-[#f0f0f0]"
+                        class="ny-step-title uppercase"
                       >
                         GET THE BONUS
                       </p>
                       <p
                         data-translate="slideStep3Text"
-                        class="text-[15px] max-[350px]:text-[12px] leading-[140%] text-[#f0f0f0] opacity-70 font-[raleway]"
+                        class="ny-step-text"
                       >
                         Your welcome bonus is ready for you in the Bonus Center.
                       </p>
@@ -385,7 +474,7 @@
         <div class="max-w-[1140px] px-[15px] mx-auto">
           <p
             data-translate="footerText"
-            class="text-[12px] leading-[140%] text-[#f0f0f0] text-center font-[raleway]"
+            class="ny-footer-text text-center"
           >
             The website www.goldbet.io is owned and operated by Ivanov I.I.
             (registration number: 12345678; with registered Address: Ivanov Ivan
@@ -2480,7 +2569,7 @@
         </div>
       </div>
       <div
-        class="preloader pointer-events-none fixed left-0 top-0 z-[1000] grid h-screen w-full place-items-center bg-[#242d27]"
+        class="preloader pointer-events-none fixed left-0 top-0 z-[1000] grid h-screen w-full place-items-center bg-[#12040a]"
       >
         <svg
           width="106"

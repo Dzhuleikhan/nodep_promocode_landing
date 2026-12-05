@@ -77,6 +77,30 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: 'Dela Gothic One';
+  src: url('../fonts/DelaGothicOne-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   --gilroy: "Girloy", "sans-serif";
   --raleway: "Raleway", "sans-serif";
@@ -85,21 +109,13 @@
 }
 
 
-#hero {
-  background: radial-gradient(49.93% 49.93% at 50% 50.07%, #69fbfc 0%, #120803 100%);
-}
-
-.hero-title {
-  text-shadow: 0 12px 16px #000;
-}
-
-.hero-subtitle {
-  text-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
-}
-
-.hero-btn {
-  box-shadow: inset 0 6px 6px 0 #fff, 0 8px 12px 0 rgba(0, 0, 0, 0.5);
-  background: linear-gradient(180deg, #ffc814 53.2%, #ff8d01 100%);
+/* Класса .swiper у слайдера нет, поэтому overflow от Swiper не работал и при свайпе слайды уезжали за плашку.
+   Стрелки и снежная шапка не обрежутся: слайдер не спозиционирован, их containing block — .ny-steps.
+   Вертикальный запас под drop-shadow цифр компенсируется отрицательным margin, высота плашки не меняется. */
+.step-slider {
+  overflow: hidden;
+  padding-block: 8px;
+  margin-block: -8px;
 }
 
 .step-slider .swiper-slide {
@@ -116,8 +132,868 @@
   opacity: 0.4;
 }
 
-.hero-title span {
-  color: #FF8D01;
+/* | LUCKY NEW YEAR: hero + шаги */
+
+.ny-hero {
+  --ny-lift: -10px;
+  --ny-gem-shift: 8px;
+  min-height: 787px;
+  background: linear-gradient(180deg, #0a0208 0%, #1b050c 35%, #12040a 75%, #12040a 100%);
+}
+
+.ny-hero img {
+  max-width: none;
+}
+
+.ny-hero-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.ny-wall {
+  position: absolute;
+  top: 150px;
+  bottom: -3px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.ny-wall-shade {
+  position: absolute;
+  top: 150px;
+  bottom: -3px;
+  left: 0;
+  width: 100%;
+  background:
+    radial-gradient(ellipse 450px 350px at calc(50% + 400px) 240px, rgba(18, 4, 10, 0) 0%, rgba(18, 4, 10, 0.45) 100%),
+    linear-gradient(90deg, rgba(18, 4, 10, 0) 70%, rgba(18, 4, 10, 0.7) 100%),
+    linear-gradient(180deg, rgba(18, 4, 10, 0) 50%, rgba(18, 4, 10, 0.7) 100%),
+    linear-gradient(90deg, rgba(18, 4, 10, 0.92) 0%, rgba(18, 4, 10, 0.72) 42%, rgba(18, 4, 10, 0.08) 62%);
+}
+
+.ny-snowfall {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  opacity: 0.7;
+}
+
+.ny-snowfall-track {
+  position: absolute;
+  top: -600px;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: url("https://3344112-img.b-cdn.net/graphic/landings/lucky-new-year/snow-tile.svg") 0 0 / 600px 600px repeat;
+}
+
+.ny-roof {
+  position: absolute;
+  top: 124px;
+  left: -0.42%;
+  width: 100.84%;
+  height: 73px;
+}
+
+.ny-ground {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 130px;
+}
+
+/* Без z-index и transform: иначе halo и фейерверк (mix-blend-mode: screen) смешивались бы только внутри сцены */
+.ny-stage {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 1110px;
+  margin-left: -555px;
+  pointer-events: none;
+}
+
+.ny-scene {
+  position: absolute;
+  left: 600px;
+  top: 40px;
+  width: 620px;
+  height: 560px;
+}
+
+.ny-halo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+}
+
+.ny-firework {
+  position: absolute;
+  left: 117px;
+  top: -20px;
+  width: 360px;
+  height: auto;
+  opacity: 0;
+  mix-blend-mode: screen;
+}
+
+.ny-lion {
+  position: absolute;
+  left: 77px;
+  top: 73px;
+  width: 440px;
+  height: auto;
+  filter: drop-shadow(0 16px 28px rgba(18, 4, 10, 0.5));
+}
+
+.ny-logo {
+  position: absolute;
+  left: 105px;
+  top: 378px;
+  width: 372px;
+  height: auto;
+  filter: drop-shadow(0 8px 16px rgba(18, 4, 10, 0.35));
+}
+
+.ny-gem {
+  position: absolute;
+}
+
+.ny-gem img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 16px rgba(18, 4, 10, 0.4));
+}
+
+.ny-gem-q {
+  left: -86px;
+  top: 416px;
+  width: 140px;
+  transform: rotate(12deg);
+}
+
+.ny-gem-a {
+  left: min(601px, calc(50vw - 215px));
+  top: 197px;
+  width: 140px;
+  transform: rotate(-10deg);
+}
+
+.ny-gem-k {
+  left: max(-249px, calc(495px - 50vw));
+  top: 554px;
+  width: 181px;
+  transform: rotate(30deg);
+  filter: blur(3.25px);
+}
+
+.ny-gem-k img {
+  filter: none;
+}
+
+.ny-firecrackers {
+  position: absolute;
+  left: -325px;
+  top: 146px;
+  width: 206px;
+  height: 193px;
+  transform-origin: 43px 0;
+}
+
+.ny-firecrackers-cord {
+  position: absolute;
+  left: 42px;
+  top: 0;
+  width: 2px;
+  height: 22px;
+  background: #c9a24a;
+}
+
+.ny-firecrackers img {
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 206px;
+  height: auto;
+}
+
+.ny-flake {
+  position: absolute;
+  width: 13px;
+  height: 13px;
+  opacity: 0.55;
+}
+
+.ny-flake-1 {
+  left: 455px;
+  top: 96px;
+}
+
+.ny-flake-2 {
+  left: 1441px;
+  top: 236px;
+}
+
+.ny-flake-3 {
+  left: 1315px;
+  top: 540px;
+}
+
+/* Снизу: 132px захода шагов + 29px снежной шапки + 40px зазора до кнопки; hero растёт по контенту от 787px */
+.ny-hero-container {
+  padding-top: 199px;
+  padding-bottom: 201px;
+}
+
+.ny-copy {
+  width: 610px;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.ny-title {
+  font-family: 'Dela Gothic One', 'Gilroy', sans-serif;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 48px;
+  color: #fff6ea;
+  text-shadow: 0 10px 18px rgba(0, 0, 0, 0.75);
+  overflow-wrap: break-word;
+}
+
+.ny-title span {
+  background: linear-gradient(180deg, #ffe27a, #f5a31a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  text-shadow: none;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.ny-title i {
+  font-style: normal;
+}
+
+.ny-subtitle {
+  max-width: 560px;
+  font-family: 'Manrope', 'Raleway', sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 32px;
+  color: #fff6ea;
+  opacity: 0.9;
+  text-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+}
+
+.ny-btn-wrap {
+  padding-top: 8px;
+}
+
+.hero-btn {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 24px 64px;
+  border-radius: 40px;
+  font-family: 'Dela Gothic One', 'Gilroy', sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 1.2;
+  color: #1a0a02;
+  background: linear-gradient(180deg, #ffe27a 0%, #ffc83a 50%, #e8891a 100%);
+  box-shadow:
+    0 0 28px rgba(255, 199, 59, 0.35),
+    0 10px 22px rgba(0, 0, 0, 0.55),
+    inset 0 -4px 6px rgba(150, 61, 0, 0.45),
+    inset 0 5px 5px rgba(255, 255, 255, 0.75);
+}
+
+/* Блик рисуется псевдоэлементом: содержимое кнопки перезаписывает перевод (innerHTML) */
+.hero-btn::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  top: 50%;
+  width: 100%;
+  height: 170px;
+  margin-top: -85px;
+  background: linear-gradient(110deg, transparent calc(50% - 28px), rgba(255, 255, 255, 0.8) 50%, transparent calc(50% + 28px));
+  mix-blend-mode: plus-lighter;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ny-steps-container {
+  margin-top: -132px;
+  margin-bottom: 40px;
+}
+
+.ny-steps {
+  padding: 24px 48px;
+  border: 2px solid #f2b84b;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #a3141b 0%, #8c0e14 45%, #4e0609 100%);
+  filter: drop-shadow(0 24px 20px rgba(0, 0, 0, 0.55));
+}
+
+.ny-steps-snow {
+  position: absolute;
+  z-index: 1;
+  left: -11px;
+  top: -29px;
+  width: calc(100% + 22px);
+  max-width: none;
+  height: 73px;
+  pointer-events: none;
+}
+
+/* padding-inline-end: swiper даёт 24px между слайдами, до 32px по макету добираем внутри слайда */
+.ny-step {
+  gap: 24px;
+  min-width: 0;
+  padding-inline-end: 8px;
+}
+
+.ny-step-number {
+  flex-shrink: 0;
+  min-width: 52px;
+  font-family: 'Dela Gothic One', 'Gilroy', sans-serif;
+  font-size: 80px;
+  line-height: 84px;
+  text-align: center;
+  background: linear-gradient(180deg, #ffe9a0, #ffc83a 50%, #e8891a);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  filter: drop-shadow(0 4px 0 #5a0508);
+}
+
+.ny-step-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+/* Слова не рвём: если длинное слово не влезает, кегль уменьшает modules/stepTitleFit.js */
+.ny-step-title {
+  font-family: 'Dela Gothic One', 'Gilroy', sans-serif;
+  font-size: 19px;
+  line-height: 1.2;
+  color: #fff6ea;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+}
+
+/* Крайний случай: слово не влезло даже в минимальный кегль — лучше перенос, чем вылет за плашку */
+.ny-step-title.is-overflow {
+  overflow-wrap: anywhere;
+}
+
+.ny-step-text {
+  font-family: 'Manrope', 'Raleway', sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 21px;
+  color: #fff6ea;
+  opacity: 0.75;
+  overflow-wrap: break-word;
+}
+
+.ny-footer-text {
+  font-family: 'Manrope', 'Raleway', sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  color: #fff6ea;
+  opacity: 0.6;
+}
+
+/* RTL: блок текста остаётся слева от сцены, текст выровнен вправо — сужаем, чтобы кнопка не наезжала на самоцвет Q */
+@media (min-width: 993px) {
+  [dir="rtl"] .ny-copy {
+    width: 520px;
+  }
+}
+
+@media (max-width: 1399px) {
+  .ny-gem-a {
+    display: none;
+  }
+}
+
+@media (max-width: 1279px) {
+  .ny-firecrackers {
+    display: none;
+  }
+
+  .ny-scene {
+    left: auto;
+    right: -40px;
+    zoom: 0.75;
+  }
+
+  .ny-stage {
+    width: calc(100% - 30px);
+    margin-left: 0;
+    left: 15px;
+  }
+
+  .ny-gem-k {
+    left: -150px;
+    top: 590px;
+  }
+
+  .ny-copy {
+    width: 520px;
+  }
+
+  .ny-title {
+    font-size: 34px;
+    line-height: 42px;
+  }
+
+  .ny-subtitle {
+    font-size: 20px;
+    line-height: 30px;
+  }
+}
+
+@media (max-width: 1139px) {
+  .ny-steps-container {
+    margin-inline: 15px;
+  }
+}
+
+@media (max-width: 992px) {
+  .ny-hero {
+    --ny-lift: -4px;
+    --ny-gem-shift: 5px;
+    min-height: 0;
+  }
+
+  /* Тёплое свечение снизу — поверх затемнения стены и гаснет до края hero, чтобы не было шва со шагами */
+  .ny-hero-bg::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 320px;
+    background: radial-gradient(ellipse 75% 130px at 50% 150px, rgba(255, 120, 40, 0.25) 0%, rgba(255, 120, 40, 0) 100%);
+  }
+
+  .ny-wall {
+    top: 310px;
+    bottom: auto;
+    left: 50%;
+    width: 1100px;
+    height: 367px;
+    margin-left: -550px;
+  }
+
+  .ny-wall-shade {
+    top: 310px;
+    bottom: 0;
+    height: auto;
+    min-height: 370px;
+    background: linear-gradient(180deg, rgba(18, 4, 10, 0.1) 0, rgba(18, 4, 10, 0.72) 111px, #12040a 370px);
+  }
+
+  .ny-roof {
+    top: 286px;
+    left: -2.13%;
+    width: 104.26%;
+    height: 71px;
+  }
+
+  .ny-ground {
+    display: none;
+  }
+
+  .ny-stage {
+    left: 50%;
+    width: 375px;
+    margin-left: -187.5px;
+  }
+
+  .ny-scene {
+    left: 38px;
+    right: auto;
+    top: 32px;
+    width: 300px;
+    height: 270px;
+    zoom: 1;
+  }
+
+  .ny-firework {
+    left: 60px;
+    top: -20px;
+    width: 180px;
+  }
+
+  .ny-lion {
+    left: 46px;
+    top: 53px;
+    width: 208px;
+  }
+
+  .ny-logo {
+    left: 54px;
+    top: 203px;
+    width: 190px;
+  }
+
+  .ny-gem-q {
+    left: -30px;
+    top: 70px;
+    width: 59px;
+  }
+
+  .ny-gem-a {
+    display: block;
+    left: 259px;
+    top: 137px;
+    width: 71px;
+  }
+
+  .ny-gem-k {
+    left: -15px;
+    top: 228px;
+    width: 95px;
+    filter: blur(1.15px);
+  }
+
+  .ny-flake-1 {
+    left: 304px;
+    top: 92px;
+  }
+
+  .ny-flake-2,
+  .ny-flake-3 {
+    display: none;
+  }
+
+  .ny-hero-container {
+    padding-top: 348px;
+    padding-bottom: 28px;
+  }
+
+  .ny-copy {
+    width: 560px;
+    margin-inline: auto;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .ny-btn-wrap {
+    padding-top: 0;
+  }
+
+  .ny-steps-container {
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .ny-copy {
+    width: 327px;
+  }
+
+  .ny-title {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .ny-subtitle {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .ny-btn-wrap {
+    width: 100%;
+  }
+
+  .hero-btn {
+    width: 100%;
+    padding: 20px 24px;
+    font-size: 19px;
+    line-height: 24px;
+  }
+
+  .hero-btn::before {
+    height: 160px;
+    margin-top: -80px;
+  }
+
+  .ny-steps-container {
+    margin-inline: 24px;
+    margin-bottom: 0;
+  }
+
+  /* Стрелки слайдера (38px, глиф в середине) сдвинуты в боковые поля плашки: контент слайда идёт между ними, не под ними */
+  .ny-steps {
+    padding: 24px 32px;
+  }
+
+  .ny-steps .swiper-button-prev {
+    left: -6px;
+  }
+
+  .ny-steps .swiper-button-next {
+    right: -6px;
+  }
+
+  .ny-steps-snow {
+    top: -27px;
+    height: 72px;
+  }
+
+  .ny-step {
+    gap: 12px;
+    padding-inline: 4px;
+  }
+
+  .ny-step-number {
+    min-width: 40px;
+    font-size: 60px;
+    line-height: 64px;
+  }
+
+  .ny-step-title {
+    font-size: 17px;
+  }
+}
+
+@media (max-width: 360px) {
+  .ny-copy {
+    width: 100%;
+  }
+
+  .ny-title {
+    font-size: 22px;
+    line-height: 28px;
+  }
+
+  .hero-btn {
+    font-size: 16px;
+    line-height: 20px;
+  }
+
+  .ny-steps-container {
+    margin-inline: 10px;
+  }
+
+  .ny-steps {
+    padding-inline: 28px;
+  }
+
+  .ny-steps .swiper-button-prev {
+    left: -10px;
+  }
+
+  .ny-steps .swiper-button-next {
+    right: -10px;
+  }
+
+  .ny-step {
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ny-firework {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .ny-lion {
+    animation: ny-lion-float 6s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  .ny-gem-q img,
+  .ny-gem-a img {
+    animation: ny-gem-float 6s ease-in-out infinite;
+  }
+
+  .ny-gem-q img {
+    animation-delay: -2s;
+  }
+
+  .ny-gem-a img {
+    animation-delay: -4.5s;
+  }
+
+  .ny-firecrackers {
+    animation: ny-swing 6s ease-in-out infinite;
+  }
+
+  .ny-firework {
+    animation: ny-firework 6s linear infinite;
+  }
+
+  .ny-flake {
+    animation: ny-flake 6s ease-in-out infinite;
+  }
+
+  .ny-snowfall-track {
+    animation: ny-snowfall 6s linear infinite;
+    will-change: transform;
+  }
+
+  .hero-btn {
+    animation: ny-btn-pulse 6s ease-in-out infinite;
+  }
+
+  .hero-btn::before {
+    animation: ny-btn-gleam 6s linear infinite;
+  }
+}
+
+@keyframes ny-lion-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  25% {
+    transform: translateY(calc(var(--ny-lift) / 2)) rotate(1.2deg);
+  }
+
+  50% {
+    transform: translateY(var(--ny-lift)) rotate(0deg);
+  }
+
+  75% {
+    transform: translateY(calc(var(--ny-lift) / 2)) rotate(-1.2deg);
+  }
+}
+
+@keyframes ny-gem-float {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  25% {
+    transform: translateY(calc(var(--ny-gem-shift) * -1)) rotate(3deg);
+  }
+
+  75% {
+    transform: translateY(var(--ny-gem-shift)) rotate(-3deg);
+  }
+}
+
+@keyframes ny-swing {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(4deg);
+  }
+
+  75% {
+    transform: rotate(-4deg);
+  }
+}
+
+@keyframes ny-firework {
+  0%, 5% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+
+  17% {
+    opacity: 1;
+  }
+
+  33.333% {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes ny-flake {
+  0%, 100% {
+    opacity: 0;
+  }
+
+  25%, 75% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes ny-snowfall {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(600px);
+  }
+}
+
+@keyframes ny-btn-gleam {
+  0%, 26.667% {
+    opacity: 0;
+    transform: translateX(-75%);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  26.668% {
+    opacity: 0.7;
+    transform: translateX(-75%);
+    animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  38.333% {
+    opacity: 0.7;
+    transform: translateX(75%);
+  }
+
+  38.334%, 100% {
+    opacity: 0;
+    transform: translateX(75%);
+  }
+}
+
+@keyframes ny-btn-pulse {
+  0%, 38.333% {
+    transform: scale(1);
+  }
+
+  44.167% {
+    transform: scale(1.03);
+  }
+
+  50%, 100% {
+    transform: scale(1);
+  }
 }
 
 /* | Language dropdown */
@@ -735,141 +1611,6 @@
   opacity: 1;
   visibility: visible;
   transform: translateY(0);
-}
-
-/* WAGER BADGE */
-
-.hero-info-inner {
-  position: relative;
-}
-
-/* Угол градиента рамки — регистрируем как <angle>, иначе он не анимируется */
-@property --wager-badge-angle {
-  syntax: "<angle>";
-  initial-value: 0deg;
-  inherits: false;
-}
-
-.wager-badge {
-  position: absolute;
-  left: 360px;
-  top: -89px;
-  background: linear-gradient(to bottom, #FF8AA3, #A11505);
-  background: linear-gradient(var(--wager-badge-angle), #FF8AA3, #A11505);
-  transform: rotate(5deg);
-  border-radius: 22px;
-  padding: 5px;
-  animation: wager-badge-spin 4s linear infinite;
-  /* Свой слой, иначе scale перерисовывает текст каждый кадр и он дрожит */
-  will-change: transform;
-}
-
-@keyframes wager-badge-spin {
-  to {
-    --wager-badge-angle: 360deg;
-  }
-}
-
-.wager-badge-inner {
-  position: relative;
-  border-radius: 18px;
-  width: 100%;
-  height: 100%;
-  background: #BF0E34;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px 16px;
-  gap: 8px;
-  text-transform: uppercase;
-}
-
-/* Блик: полоса едет слева направо поверх содержимого, затем пауза до следующего цикла */
-.wager-badge-inner::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 2;
-  border-radius: inherit;
-  pointer-events: none;
-  background-image: linear-gradient(105deg,
-      transparent 42%,
-      rgba(255, 255, 255, 0.4) 50%,
-      transparent 58%);
-  background-repeat: no-repeat;
-  background-size: 250% 100%;
-  animation: wager-badge-shine 4.5s ease-in-out infinite;
-}
-
-@keyframes wager-badge-shine {
-  0% {
-    background-position: 100% 0;
-  }
-
-  45%,
-  100% {
-    background-position: 0 0;
-  }
-}
-
-/* Слой обводки: белые буквы с обводкой, поверх них ::after кладёт градиентную заливку */
-.wager-badge-amount {
-  position: relative;
-  font-size: 52px;
-  font-weight: 900;
-  line-height: 1;
-  color: #ffffff;
-  -webkit-text-stroke: 4px #ffffff;
-  paint-order: stroke fill;
-  filter: drop-shadow(0 4px 5px #2A0707);
-}
-
-.wager-badge-amount::after {
-  content: attr(data-text);
-  position: absolute;
-  left: 0;
-  top: 0;
-  -webkit-text-stroke-width: 0;
-  background-image: linear-gradient(to bottom, #E6B103, #FF6200);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-}
-
-.wager-badge-text {
-  font-size: 28px;
-  font-weight: 800;
-  color: #ffffff;
-  filter: drop-shadow(0 4px 5px #2A0707);
-}
-
-@media (max-width: 992px) {
-  .wager-badge {
-    position: relative;
-    left: auto;
-    top: auto;
-    transform: rotate(0);
-    margin-bottom: 16px;
-  }
-}
-
-@media (max-width: 576px) {
-  .wager-badge {
-    margin-bottom: 10px;
-  }
-
-  .wager-badge-amount {
-    font-size: 36px;
-  }
-
-  .wager-badge-text {
-    font-size: 20px;
-  }
-
-  .wager-badge-inner {
-    flex-wrap: wrap;
-  }
 }
 
 /* Библиотека сообщает о пустом поиске только скринридеру (.iti__a11y-text), а

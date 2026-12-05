@@ -4,7 +4,7 @@ import "./style.css";
 import "intl-tel-input/build/css/intlTelInput.css";
 
 import "../modules/slider";
-import "../modules/animations";
+import "../modules/stepTitleFit";
 import "../modules/fetchingDomain";
 import "../modules/geoLocation";
 import "../modules/itiTelInput";

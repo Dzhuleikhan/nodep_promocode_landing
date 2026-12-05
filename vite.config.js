@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 const DEV_PROXY_TARGET = "https://goldbet.fun";
 
 export default defineConfig({
-  base: "https://landing-res.b-cdn.net/freespins/monkeyheist/",
+  base: "https://landing-res.b-cdn.net/freespins/luckynewyear/",
   esbuild: {
     supported: {
       "top-level-await": true,
