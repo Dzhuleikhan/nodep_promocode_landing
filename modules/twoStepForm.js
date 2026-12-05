@@ -17,7 +17,7 @@ import {
 } from "../public/data";
 import { geoData, geoReady, settingZipCodePlaceholder } from "./geoLocation";
 import { translations } from "/public/translations";
-import { twoStepiti } from "./itiTelInput";
+import { twoStepiti, isPhoneInputHidden } from "./itiTelInput";
 import { newDomain } from "./fetchingDomain";
 import { getUrlParameter, getTestUserParams } from "./params";
 import { goToRegister } from "./regTest";
@@ -479,8 +479,9 @@ if (twoStepFormSecondStep) {
 
   // ? IPQS (phone-guard): кормим сниппет номером (E.164 + страна) из data-атрибутов.
   // Пишем ТОЛЬКО при валидном формате, чтобы не бить IPQS по неполному вводу.
+  // Телефон скрыт — сниппету номер не отдаём, проверять нечего.
   const syncPhoneGuardData = () => {
-    if (isPhoneFormatValid()) {
+    if (!isPhoneInputHidden() && isPhoneFormatValid()) {
       const { dialCode, iso2 } = twoStepiti.getSelectedCountryData();
       const digits = twoStepFormPhoneInput.value.trim().replace(/\D/g, "");
       twoStepFormPhoneInput.dataset.pgE164 = `${dialCode}${digits}`; // только цифры, без "+"
@@ -520,7 +521,10 @@ if (twoStepFormSecondStep) {
   const phoneSpinnerEl = document.querySelector(".two-step-phone-spinner");
   const updatePhoneSpinner = () => {
     if (!phoneSpinnerEl) return;
-    phoneSpinnerEl.classList.toggle("hidden", !isPhoneChecking());
+    phoneSpinnerEl.classList.toggle(
+      "hidden",
+      isPhoneInputHidden() || !isPhoneChecking(),
+    );
   };
 
   // Полная валидность для гейтинга кнопки: формат ок И номер НЕ занят.
@@ -542,6 +546,7 @@ if (twoStepFormSecondStep) {
     if (!phoneAlertEl) return;
     const st = getPhoneStatus(currentPhoneE164());
     const taken =
+      !isPhoneInputHidden() &&
       isPhoneFormatValid() &&
       st &&
       !st.pending &&
@@ -573,7 +578,11 @@ if (twoStepFormSecondStep) {
   const ERROR_COLOR = "#ff5530";
 
   const validateInputs = (validColor, invalidColor) => {
-    const fields = isPhoneOnlyMode
+    // Телефон скрыт (гео нет в SMS-списке ГБ) — шаг 2 проходится по почте и
+    // паролю, в регистрацию уходит phone="". Пока решения нет, телефон остаётся
+    // в списке полей: пустой, он держит кнопку.
+    const phoneHidden = isPhoneInputHidden();
+    const allFields = isPhoneOnlyMode
       ? [
           { input: twoStepFormPhoneInput, isValid: isPhoneFieldValid() },
           { input: twoStepFormPasswordInput, isValid: isPasswordFieldValid() },
@@ -583,6 +592,9 @@ if (twoStepFormSecondStep) {
           { input: twoStepFormEmailInput, isValid: isEmailFieldValid() },
           { input: twoStepFormPasswordInput, isValid: isPasswordFieldValid() },
         ];
+    const fields = phoneHidden
+      ? allFields.filter(({ input }) => input !== twoStepFormPhoneInput)
+      : allFields;
 
     let validCount = 0;
     fields.forEach(({ input, isValid }) => {
@@ -615,7 +627,7 @@ if (twoStepFormSecondStep) {
     if (percentage === 100) {
       const dialCode = twoStepiti.getSelectedCountryData().dialCode;
       const sanitizedPhone = twoStepFormPhoneInput.value.replace(/\D/g, "");
-      twoStepFormData.phone = `${dialCode}${sanitizedPhone}`;
+      twoStepFormData.phone = phoneHidden ? "" : `${dialCode}${sanitizedPhone}`;
       twoStepFormData.password = twoStepFormPasswordInput.value;
 
       if (!isPhoneOnlyMode) {
@@ -645,6 +657,7 @@ if (twoStepFormSecondStep) {
   // Телефон: на blur запускаем IPQS (сниппет сам, по data-атрибутам) + проверку
   // занятости, на вердикт — пересчёт кнопки.
   const triggerPhoneCheck = () => {
+    if (isPhoneInputHidden()) return;
     syncPhoneGuardData(); // отдать сниппету номер до того, как он прочтёт на blur
     if (isPhoneGuardPending()) isIpqsChecking = true; // запустился IPQS → крутим спиннер
     if (isPhoneFormatValid()) {
@@ -659,6 +672,17 @@ if (twoStepFormSecondStep) {
     syncPhoneGuardData();
     twoStepFormPhoneInput.style.color = "#8726FF";
     validateInputs("#4ED937", "#8726FF");
+  });
+
+  // Решение по телефону пришло, когда игрок уже заполняет шаг 2, — пересчитываем кнопку.
+  window.addEventListener("phoneInput:decided", () => {
+    if (
+      [twoStepFormPhoneInput, twoStepFormEmailInput, twoStepFormPasswordInput].some(
+        (input) => input?.value,
+      )
+    ) {
+      validateInputs("#4ED937", "#8726FF");
+    }
   });
 
   // Вердикт IPQS прилетел асинхронно → снять спиннер и пересчитать кнопку/рамку.
@@ -734,8 +758,11 @@ if (twoStepFormSecondStep) {
     !!st && !st.pending && !st.errored && typeof st.available === "boolean";
 
   twoStepFormSecondStepBtn.addEventListener("click", async (e) => {
+    // Телефон скрыт — проверять нечего, переход держит только почта.
     const needPhone =
-      isPhoneFormatValid() && !isDefinitive(getPhoneStatus(currentPhoneE164()));
+      !isPhoneInputHidden() &&
+      isPhoneFormatValid() &&
+      !isDefinitive(getPhoneStatus(currentPhoneE164()));
     const needEmail =
       !isPhoneOnlyMode &&
       regex.test(twoStepFormEmailInput.value.trim()) &&
@@ -754,7 +781,9 @@ if (twoStepFormSecondStep) {
     await Promise.all(tasks);
     validateInputs("#4ED937", "#ff5530"); // обновить алерты/кнопку по вердиктам
 
-    const phoneTaken = getPhoneStatus(currentPhoneE164())?.available === false;
+    const phoneTaken =
+      !isPhoneInputHidden() &&
+      getPhoneStatus(currentPhoneE164())?.available === false;
     const emailTaken =
       !isPhoneOnlyMode && getEmailStatus(currentEmail())?.available === false;
     if (!phoneTaken && !emailTaken) {
