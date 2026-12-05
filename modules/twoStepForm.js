@@ -1,6 +1,6 @@
 import { countryFlags, countryCurrencyData } from "../public/data";
 import { geoData, settingZipCodePlaceholder } from "./geoLocation";
-import { twoStepiti } from "./itiTelInput";
+import { twoStepiti, isPhoneInputHidden } from "./itiTelInput";
 import { newDomain } from "./fetchingDomain";
 import { getUrlParameter, getTestUserParams } from "./params";
 import { goToRegister } from "./regTest";
@@ -849,8 +849,12 @@ if (twoStepFormFourthStep) {
   ];
 
   const validateInputs1 = (validColor, invalidColor) => {
+    const phoneHidden = isPhoneInputHidden();
+    const fields = phoneHidden
+      ? inputValidations1.filter(({ input }) => input !== twoStepPhoneInput)
+      : inputValidations1;
     let validCount = 0;
-    const totalInputs = inputValidations1.length;
+    const totalInputs = fields.length;
 
     let twoStepCode = twoStepiti.getSelectedCountryData().dialCode;
     let twoStepPhoneNumber = twoStepPhoneInput.value.trim();
@@ -859,7 +863,7 @@ if (twoStepFormFourthStep) {
     let fullPhoneNumber = `${twoStepCode}${sanitizedPhoneNumber}`;
 
     // Validate each input
-    inputValidations1.forEach(({ input, condition }) => {
+    fields.forEach(({ input, condition }) => {
       const isValid = condition(input.value.trim()); // Check validity
       input.style.color = isValid ? validColor : invalidColor; // Apply text color
       if (isValid) validCount++;
@@ -876,7 +880,9 @@ if (twoStepFormFourthStep) {
       twoStepFormData.city = validateStringInput(twoStepCityInput.value);
       twoStepFormData.address = validateStringInput(twoStepAddressInput.value);
       twoStepFormData.zipCode = validateStringInput(twoStepZipcodeInput.value);
-      if (twoStepPhoneInput.value.trim() !== "" && twoStepiti.isValidNumber()) {
+      if (phoneHidden) {
+        twoStepFormData.phone = "";
+      } else if (twoStepPhoneInput.value.trim() !== "" && twoStepiti.isValidNumber()) {
         twoStepFormData.phone = fullPhoneNumber;
       }
     } else {
@@ -896,6 +902,11 @@ if (twoStepFormFourthStep) {
   twoStepPhoneInput.addEventListener("countrychange", () => {
     twoStepPhoneInput.value = "";
     validateInputs1("#4ED937", "#8726FF");
+  });
+  window.addEventListener("phoneInput:decided", () => {
+    if (inputValidations1.some(({ input }) => input.value)) {
+      validateInputs1("#4ED937", "#8726FF");
+    }
   });
 }
 
