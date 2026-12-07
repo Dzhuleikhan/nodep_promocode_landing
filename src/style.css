@@ -206,7 +206,7 @@
   height: 130px;
 }
 
-/* Без z-index и transform: иначе halo и фейерверк (mix-blend-mode: screen) смешивались бы только внутри сцены */
+/* Без z-index и transform: иначе halo (mix-blend-mode: screen) смешивался бы только внутри сцены */
 .ny-stage {
   position: absolute;
   top: 0;
@@ -230,16 +230,6 @@
   inset: 0;
   width: 100%;
   height: 100%;
-  mix-blend-mode: screen;
-}
-
-.ny-firework {
-  position: absolute;
-  left: 117px;
-  top: -20px;
-  width: 360px;
-  height: auto;
-  opacity: 0;
   mix-blend-mode: screen;
 }
 
@@ -295,6 +285,18 @@
 }
 
 .ny-gem-k img {
+  filter: none;
+}
+
+.ny-gem-j {
+  left: 556px;
+  top: 16px;
+  width: 95px;
+  transform: rotate(35deg);
+  filter: blur(2px);
+}
+
+.ny-gem-j img {
   filter: none;
 }
 
@@ -454,9 +456,9 @@
 .ny-steps-snow {
   position: absolute;
   z-index: 1;
-  left: -11px;
+  left: -3px;
   top: -29px;
-  width: calc(100% + 22px);
+  width: calc(100% + 6px);
   max-width: none;
   height: 73px;
   pointer-events: none;
@@ -644,12 +646,6 @@
     zoom: 1;
   }
 
-  .ny-firework {
-    left: 60px;
-    top: -20px;
-    width: 180px;
-  }
-
   .ny-lion {
     left: 46px;
     top: 53px;
@@ -680,6 +676,10 @@
     top: 228px;
     width: 95px;
     filter: blur(1.15px);
+  }
+
+  .ny-gem-j {
+    display: none;
   }
 
   .ny-flake-1 {
@@ -820,12 +820,6 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .ny-firework {
-    display: none;
-  }
-}
-
 @media (prefers-reduced-motion: no-preference) {
   .ny-lion {
     animation: ny-lion-float 6s ease-in-out infinite;
@@ -833,7 +827,8 @@
   }
 
   .ny-gem-q img,
-  .ny-gem-a img {
+  .ny-gem-a img,
+  .ny-gem-j img {
     animation: ny-gem-float 6s ease-in-out infinite;
   }
 
@@ -845,12 +840,12 @@
     animation-delay: -4.5s;
   }
 
-  .ny-firecrackers {
-    animation: ny-swing 6s ease-in-out infinite;
+  .ny-gem-j img {
+    animation-delay: -1s;
   }
 
-  .ny-firework {
-    animation: ny-firework 6s linear infinite;
+  .ny-firecrackers {
+    animation: ny-swing 6s ease-in-out infinite;
   }
 
   .ny-flake {
@@ -914,27 +909,6 @@
 
   75% {
     transform: rotate(-4deg);
-  }
-}
-
-@keyframes ny-firework {
-  0%, 5% {
-    opacity: 0;
-    transform: scale(0.6);
-  }
-
-  17% {
-    opacity: 1;
-  }
-
-  33.333% {
-    opacity: 0;
-    transform: scale(1.1);
-  }
-
-  100% {
-    opacity: 0;
-    transform: scale(1.1);
   }
 }
 
