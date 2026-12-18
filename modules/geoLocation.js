@@ -81,7 +81,7 @@ export const getInitialLanguage = () => {
   const browserLang = navigator.language.split("-")[0];
   const lang = BROWSER_LANG_ALIASES[browserLang] ?? browserLang;
 
-  return SupportedLanguages.includes(lang) ? lang : "en";
+  return SupportedLanguages.includes(lang) && translations[lang] ? lang : "en";
 };
 
 localStorage.setItem("preferredLanguage", getInitialLanguage());
