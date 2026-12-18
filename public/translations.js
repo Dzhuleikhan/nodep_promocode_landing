@@ -12,6 +12,9 @@ export const translations = {
       "No KYC verification needed for crypto deposits and withdrawals.",
     advantege3Title: "25% Referral Bonus",
     advantege3Text: "Invite players and earn 25% of the casino’s revenue.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "All content on this website is provided for marketing and informational purposes only. It does not constitute professional, legal, financial, medical, or any other type of advice. We make no representations or warranties of any kind regarding the accuracy, completeness, or suitability of the information. Any reliance you place on this content is strictly at your own risk. Site assumes no responsibility or liability for any loss or damage incurred as a result of using this website or its materials.",
     // | Form
@@ -176,6 +179,9 @@ export const translations = {
       "Aucune vérification KYC n’est nécessaire pour les dépôts et retraits en crypto.",
     advantege3Title: "Bonus de Parrainage de 25%",
     advantege3Text: "Invitez des joueurs et gagnez 25% des revenus du casino.",
+    footerTerms: "Termes et Conditions",
+    footerBonusTerms: "Termes et conditions des bonus",
+    footerResponsibleGaming: "Politique de jeu responsable",
     footerText:
       "Tout le contenu de ce site web est fourni à des fins de marketing et d'information uniquement. Il ne constitue pas un conseil professionnel, juridique, financier, médical ou tout autre type de conseil. Nous ne faisons aucune déclaration ni ne donnons aucune garantie d'aucune sorte concernant l'exactitude, l'exhaustivité ou l'adéquation des informations. Toute confiance que vous accordez à ce contenu est strictement à vos propres risques. Le site décline toute responsabilité pour toute perte ou tout dommage encouru à la suite de l'utilisation de ce site web ou de ses contenus.",
     // | Form
@@ -235,6 +241,9 @@ export const translations = {
       "Nu este necesară verificarea KYC pentru depuneri și retrageri în cripto.",
     advantege3Title: "Bonus de Refferal 25%",
     advantege3Text: "Invită jucători și câștigă 25% din veniturile cazinoului.",
+    footerTerms: "Termeni și condiții",
+    footerBonusTerms: "Termeni și Condiții Bonus",
+    footerResponsibleGaming: "Politica Privind Jocul Responsabil",
     footerText:
       "Întregul conținut al acestui site web este furnizat exclusiv în scopuri de marketing și informare. Acesta nu constituie consultanță profesională, juridică, financiară, medicală sau de orice alt tip. Nu oferim nicio declarație sau garanție de niciun fel cu privire la acuratețea, completitudinea sau adecvarea informațiilor. Orice încredere acordată acestui conținut este strict pe propriul risc. Site-ul nu își asumă nicio responsabilitate pentru nicio pierdere sau daună suferită ca urmare a utilizării acestui site web sau a materialelor sale.",
     // | Form
@@ -372,6 +381,9 @@ export const translations = {
     advantege3Title: "25% Ajánlói Bónusz",
     advantege3Text:
       "Hívj meg játékosokat, és szerezz 25%-ot a kaszinó bevételéből.",
+    footerTerms: "Feltételek és feltételek",
+    footerBonusTerms: "Bónuszfeltételek",
+    footerResponsibleGaming: "Felelősségteljes játékpolitika",
     footerText:
       "A weboldal teljes tartalma kizárólag marketing és tájékoztatási célokat szolgál. Nem minősül szakmai, jogi, pénzügyi, orvosi vagy bármilyen egyéb tanácsnak. Nem vállalunk semmilyen nyilatkozatot vagy garanciát az információk pontosságára, teljességére vagy alkalmasságára vonatkozóan. Az ebben a tartalomban való bármilyen bizalom kizárólag saját kockázatra történik. Az oldal nem vállal felelősséget semmilyen veszteségért vagy kárért, amely a weboldal vagy annak anyagainak használatából ered.",
     // | Form
@@ -432,6 +444,9 @@ export const translations = {
     advantege3Title: "25% Bonus za Polecenie",
     advantege3Text:
       "Zaproś graczy i zarabiaj 25% przychodów kasyna od ich gry.",
+    footerTerms: "Zasady i warunki",
+    footerBonusTerms: "Warunki premiowe",
+    footerResponsibleGaming: "Polityka odpowiedzialnej gry",
     footerText:
       "Cała zawartość tej strony internetowej jest udostępniana wyłącznie w celach marketingowych i informacyjnych. Nie stanowi ona żadnej porady zawodowej, prawnej, finansowej, medycznej ani żadnego innego rodzaju porady. Nie składamy żadnych oświadczeń ani gwarancji jakiegokolwiek rodzaju dotyczących dokładności, kompletności lub przydatności informacji. Wszelkie poleganie na tych treściach odbywa się wyłącznie na własne ryzyko. Strona nie ponosi żadnej odpowiedzialności za jakiekolwiek straty lub szkody wynikające z korzystania z tej strony internetowej lub jej materiałów.",
     // | Form
@@ -491,6 +506,9 @@ export const translations = {
     advantege3Title: "25% bonus za doporučení",
     advantege3Text:
       "Pozvěte hráče a získejte 25% z příjmů kasina z jejich hry.",
+    footerTerms: "Smluvní podmínky",
+    footerBonusTerms: "Smluvní podmínky bonusů",
+    footerResponsibleGaming: "Zásady zodpovědného hraní",
     footerText:
       "Veškerý obsah těchto webových stránek je poskytován výhradně pro marketingové a informační účely. Nepředstavuje odborné, právní, finanční, lékařské ani jakékoli jiné poradenství. Neposkytujeme žádná prohlášení ani záruky jakéhokoli druhu ohledně přesnosti, úplnosti nebo vhodnosti informací. Jakékoli spoléhání se na tento obsah je výhradně na vaše vlastní riziko. Stránka nenese žádnou odpovědnost za jakoukoli ztrátu nebo škodu vzniklou v důsledku používání těchto webových stránek nebo jejich materiálů.",
     // | Form
@@ -551,6 +569,9 @@ export const translations = {
     advantege3Title: "25% bonus za priporočilo",
     advantege3Text:
       "Povabite igralce in zaslužite 25% prihodkov igralnice od njihove igre.",
+    footerTerms: "Pogoji in določila",
+    footerBonusTerms: "Pogoji bonusa",
+    footerResponsibleGaming: "Politika odgovornega igranja",
     footerText:
       "Vsa vsebina tega spletnega mesta je na voljo izključno za tržne in informativne namene. Ne predstavlja strokovnega, pravnega, finančnega, zdravstvenega ali kakršnega koli drugega nasveta. Ne dajemo nobenih izjav ali jamstev kakršne koli vrste glede točnosti, popolnosti ali ustreznosti informacij. Vsako zanašanje na to vsebino je izključno na lastno odgovornost. Spletno mesto ne prevzema nobene odgovornosti za kakršno koli izgubo ali škodo, ki nastane zaradi uporabe tega spletnega mesta ali njegovih gradiv.",
     // | Form
@@ -611,6 +632,9 @@ export const translations = {
     advantege3Title: "25% μπόνους παραπομπής",
     advantege3Text:
       "Προσκαλέστε παίκτες και κερδίστε το 25% των εσόδων του καζίνο από το παιχνίδι τους.",
+    footerTerms: "Όροι και Προϋποθέσεις",
+    footerBonusTerms: "Όροι και Προϋποθέσεις Μπόνους",
+    footerResponsibleGaming: "Πολιτική Υπεύθυνου Παιχνιδιού",
     footerText:
       "Όλο το περιεχόμενο αυτού του ιστότοπου παρέχεται αποκλειστικά για σκοπούς μάρκετινγκ και ενημέρωσης. Δεν αποτελεί επαγγελματική, νομική, οικονομική, ιατρική ή οποιουδήποτε άλλου είδους συμβουλή. Δεν παρέχουμε καμία δήλωση ή εγγύηση οποιουδήποτε είδους σχετικά με την ακρίβεια, την πληρότητα ή την καταλληλότητα των πληροφοριών. Οποιαδήποτε εμπιστοσύνη στο παρόν περιεχόμενο γίνεται αποκλειστικά με δική σας ευθύνη. Ο ιστότοπος δεν φέρει καμία ευθύνη για οποιαδήποτε απώλεια ή ζημία που προκύπτει από τη χρήση αυτού του ιστότοπου ή των υλικών του.",
     // | Form
@@ -670,6 +694,9 @@ export const translations = {
     advantege3Title: "25% henvisningsbonus",
     advantege3Text:
       "Inviter spillere og tjen 25% av casinoets inntekter fra deres spill.",
+    footerTerms: "Vilkår og betingelser",
+    footerBonusTerms: "Bonusvilkår og betingelser",
+    footerResponsibleGaming: "Ansvarlig spillpolitikk",
     footerText:
       "Alt innhold på dette nettstedet leveres kun for markedsførings- og informasjonsformål. Det utgjør ikke profesjonell, juridisk, økonomisk, medisinsk eller annen type rådgivning. Vi gir ingen erklæringer eller garantier av noe slag når det gjelder nøyaktighet, fullstendighet eller egnethet av informasjonen. All tillit til dette innholdet skjer utelukkende på egen risiko. Nettstedet påtar seg ikke ansvar for tap eller skade som oppstår som følge av bruk av dette nettstedet eller dets materiale.",
     // | Form
@@ -729,6 +756,9 @@ export const translations = {
     advantege3Title: "25% hänvisningsbonus",
     advantege3Text:
       "Bjud in spelare och tjäna 25% av casinots intäkter från deras spel.",
+    footerTerms: "Villkor",
+    footerBonusTerms: "Bonusvillkor och regler",
+    footerResponsibleGaming: "Ansvarsfullt spelande policy",
     footerText:
       "Allt innehåll på denna webbplats tillhandahålls endast för marknadsförings- och informationsändamål. Det utgör inte professionell, juridisk, finansiell, medicinsk eller någon annan typ av rådgivning. Vi lämnar inga garantier eller utfästelser av något slag beträffande informationens riktighet, fullständighet eller lämplighet. Allt förlitande på detta innehåll sker helt på egen risk. Webbplatsen ansvarar inte för någon förlust eller skada som uppstår till följd av användning av denna webbplats eller dess material.",
     // | Form
@@ -787,6 +817,9 @@ export const translations = {
     advantege3Title: "25% bonus za odporúčanie",
     advantege3Text:
       "Pozvite hráčov a získajte 25% z príjmov kasína z ich hrania.",
+    footerTerms: "Podmienky",
+    footerBonusTerms: "Podmienky a pravidlá bonusu",
+    footerResponsibleGaming: "Politika zodpovedného hrania",
     footerText:
       "Celý obsah tejto webovej stránky sa poskytuje výhradne na marketingové a informačné účely. Nepredstavuje odborné, právne, finančné, lekárske ani akékoľvek iné poradenstvo. Neposkytujeme žiadne vyhlásenia ani záruky akéhokoľvek druhu týkajúce sa presnosti, úplnosti alebo vhodnosti informácií. Akékoľvek spoliehanie sa na tento obsah je výlučne na vaše vlastné riziko. Stránka nenesie žiadnu zodpovednosť za akúkoľvek stratu alebo škodu vzniknutú v dôsledku používania tejto webovej stránky alebo jej materiálov.",
     // | Formulár
@@ -845,6 +878,9 @@ export const translations = {
       "Для криптовалютных депозитов и выводов не требуется верификация KYC.",
     advantege3Title: "25% бонус за рефералов",
     advantege3Text: "Приглашайте игроков и зарабатывайте 25% от дохода казино.",
+    footerTerms: "Правила и условия",
+    footerBonusTerms: "Правила и условия бонусов",
+    footerResponsibleGaming: "Политика ответственной игры",
     footerText:
       "Весь контент этого веб-сайта предоставляется исключительно в маркетинговых и информационных целях. Он не является профессиональной, юридической, финансовой, медицинской или любой иной консультацией. Мы не даём никаких заявлений или гарантий любого рода относительно точности, полноты или пригодности информации. Любое использование данного контента осуществляется исключительно на ваш собственный риск. Сайт не несёт ответственности за любые убытки или ущерб, возникшие в результате использования этого веб-сайта или его материалов.",
     // | Форма
@@ -905,6 +941,9 @@ export const translations = {
     advantege3Title: "Bono de Referido del 25%",
     advantege3Text:
       "Invita jugadores y gana el 25% de los ingresos del casino.",
+    footerTerms: "Términos y condiciones",
+    footerBonusTerms: "Términos y condiciones de bonos",
+    footerResponsibleGaming: "Política de juego responsable",
     footerText:
       "Todo el contenido de este sitio web se proporciona únicamente con fines de marketing e informativos. No constituye asesoramiento profesional, legal, financiero, médico ni de ningún otro tipo. No realizamos ninguna declaración ni ofrecemos ninguna garantía de ningún tipo en cuanto a la exactitud, integridad o idoneidad de la información. Cualquier confianza depositada en este contenido es estrictamente bajo su propio riesgo. El sitio no asume ninguna responsabilidad por cualquier pérdida o daño derivado del uso de este sitio web o de sus materiales.",
     // | Formulario
@@ -964,6 +1003,9 @@ export const translations = {
       "Não é necessária verificação KYC para depósitos e saques em criptomoedas.",
     advantege3Title: "Bônus de Referência de 25%",
     advantege3Text: "Convide jogadores e ganhe 25% da receita do cassino.",
+    footerTerms: "Termos e Condições",
+    footerBonusTerms: "Termos e Condições de Bônus",
+    footerResponsibleGaming: "Política de jogo responsável",
     footerText:
       "Todo o conteúdo deste website é fornecido exclusivamente para fins de marketing e informação. Não constitui aconselhamento profissional, jurídico, financeiro, médico ou qualquer outro tipo de aconselhamento. Não fazemos quaisquer declarações ou garantias de qualquer tipo quanto à precisão, integridade ou adequação das informações. Qualquer confiança depositada neste conteúdo é estritamente por sua conta e risco. O site não assume qualquer responsabilidade por qualquer perda ou dano decorrente da utilização deste website ou dos seus materiais.",
     // | Formulário
@@ -1023,6 +1065,9 @@ export const translations = {
       "Keine KYC-Verifizierung für Krypto-Einzahlungen und -Auszahlungen erforderlich.",
     advantege3Title: "25% Empfehlungsbonus",
     advantege3Text: "Lade Spieler ein und verdiene 25% des Casino-Umsatzes.",
+    footerTerms: "Geschäftsbedingungen",
+    footerBonusTerms: "Bonusbedingungen",
+    footerResponsibleGaming: "Richtlinie für verantwortungsbewusstes Spielen",
     footerText:
       "Der gesamte Inhalt dieser Website wird ausschließlich zu Marketing- und Informationszwecken bereitgestellt. Er stellt keine professionelle, rechtliche, finanzielle, medizinische oder sonstige Beratung dar. Wir geben keinerlei Zusicherungen oder Garantien hinsichtlich der Richtigkeit, Vollständigkeit oder Eignung der Informationen. Jegliches Vertrauen in diese Inhalte erfolgt ausschließlich auf Ihr eigenes Risiko. Die Website übernimmt keine Verantwortung für Verluste oder Schäden, die aus der Nutzung dieser Website oder ihrer Materialien entstehen.",
     // | Form
@@ -1084,6 +1129,9 @@ export const translations = {
       "Nessuna verifica KYC necessaria per depositi e prelievi in criptovaluta.",
     advantege3Title: "Bonus di riferimento del 25%",
     advantege3Text: "Invita giocatori e guadagna il 25% dei ricavi del casinò.",
+    footerTerms: "Termini e Condizioni",
+    footerBonusTerms: "Termini e Condizioni del Bonus",
+    footerResponsibleGaming: "Politica di Gioco Responsabile",
     footerText:
       "L’intero contenuto di questo sito web è fornito esclusivamente a scopo di marketing e informazione. Non costituisce consulenza professionale, legale, finanziaria, medica o di qualsiasi altro tipo. Non forniamo alcuna dichiarazione o garanzia di alcun tipo riguardo all’accuratezza, completezza o idoneità delle informazioni. Qualsiasi affidamento su tali contenuti è esclusivamente a proprio rischio. Il sito non si assume alcuna responsabilità per eventuali perdite o danni derivanti dall’uso di questo sito web o dei suoi materiali.",
     // | Form
@@ -1142,6 +1190,9 @@ export const translations = {
       "Krüptosissemaksete ja -väljamaksete jaoks ei ole KYC kinnitust vaja.",
     advantege3Title: "25% soovitusboonus",
     advantege3Text: "Kutsu mängijaid ja teeni 25% kasiino tulust.",
+    footerTerms: "Tingimused",
+    footerBonusTerms: "Boonuse tingimused",
+    footerResponsibleGaming: "Vastutustundliku mängimise poliitika",
     footerText:
       "Kogu selle veebisaidi sisu on esitatud üksnes turunduslikel ja informatiivsetel eesmärkidel. See ei kujuta endast professionaalset, juriidilist, finants-, meditsiinilist ega muud liiki nõuannet. Me ei anna mingeid kinnitusi ega garantiisid teabe täpsuse, täielikkuse või sobivuse kohta. Igasugune sellele sisule tuginemine toimub täielikult teie enda vastutusel. Veebisait ei vastuta ühegi kahju või kaotuse eest, mis tuleneb selle veebisaidi või selle materjalide kasutamisest.",
     // | Form
@@ -1310,6 +1361,9 @@ export const translations = {
       "Kripto iemaksām un izmaksām nav nepieciešama KYC verifikācija.",
     advantege3Title: "25% ieteikumu bonuss",
     advantege3Text: "Uzaicini spēlētājus un nopelni 25% no kazino ieņēmumiem.",
+    footerTerms: "Noteikumi un nosacījumi",
+    footerBonusTerms: "Bonusa noteikumi un nosacījumi",
+    footerResponsibleGaming: "Atbildīgas spēles politika",
     footerText:
       "Visa šīs tīmekļa vietnes saturs tiek sniegts tikai mārketinga un informatīviem nolūkiem. Tas nav profesionāls, juridisks, finanšu, medicīnisks vai jebkāda cita veida padoms. Mēs nesniedzam nekādus paziņojumus vai garantijas par informācijas precizitāti, pilnīgumu vai piemērotību. Jebkāda paļaušanās uz šo saturu ir tikai uz jūsu pašu risku. Vietne neuzņemas nekādu atbildību par jebkādiem zaudējumiem vai kaitējumu, kas rodas šīs tīmekļa vietnes vai tās materiālu izmantošanas rezultātā.",
     // | Form
@@ -1491,6 +1545,9 @@ export const translations = {
     advantege2Text: "Kripto įnašams ir išmokėjimams nereikia KYC patvirtinimo.",
     advantege3Title: "25% rekomendacijų premija",
     advantege3Text: "Pakviesk žaidėjus ir uždirbk 25% kazino pajamų.",
+    footerTerms: "Taisyklės ir sąlygos",
+    footerBonusTerms: "Bonuso taisyklės ir sąlygos",
+    footerResponsibleGaming: "Atsakingo lošimo politika",
     footerText:
       "Visas šios svetainės turinys pateikiamas tik rinkodaros ir informaciniais tikslais. Tai nėra profesinė, teisinė, finansinė, medicininė ar bet kokia kita konsultacija. Mes neteikiame jokių pareiškimų ar garantijų dėl informacijos tikslumo, išsamumo ar tinkamumo. Bet koks pasitikėjimas šiuo turiniu yra tik jūsų pačių rizika. Svetainė neprisiima jokios atsakomybės už bet kokius nuostolius ar žalą, patirtą naudojantis šia svetaine ar jos medžiaga.",
     // | Form
@@ -1675,6 +1732,9 @@ export const translations = {
       "Za kripto uplate i isplate nije potrebna KYC verifikacija.",
     advantege3Title: "25% referral bonus",
     advantege3Text: "Pozovi igrače i zaradi 25% prihoda kasina.",
+    footerTerms: "Uvjeti i odredbe",
+    footerBonusTerms: "Uvjeti i odredbe bonusa",
+    footerResponsibleGaming: "Politika odgovornog igranja",
     footerText:
       "Cjelokupan sadržaj ove web stranice pruža se isključivo u marketinške i informativne svrhe. Ne predstavlja profesionalni, pravni, financijski, medicinski niti bilo kakav drugi oblik savjeta. Ne dajemo nikakva jamstva niti izjave bilo koje vrste u pogledu točnosti, potpunosti ili prikladnosti informacija. Svako oslanjanje na ovaj sadržaj isključivo je na vlastitu odgovornost. Web stranica ne preuzima nikakvu odgovornost za bilo kakav gubitak ili štetu nastalu korištenjem ove web stranice ili njezinih materijala.",
     // | Form
@@ -1849,6 +1909,9 @@ export const translations = {
       "Ingen KYC-verifikation nødvendig for kryptodepoter og -udbetalinger.",
     advantege3Title: "25% Henvisningsbonus",
     advantege3Text: "Invitér spillere og tjen 25% af kasinoets indtægter.",
+    footerTerms: "Vilkår og betingelser",
+    footerBonusTerms: "Bonusvilkår og betingelser",
+    footerResponsibleGaming: "Politik for ansvarligt spil",
     footerText:
       "Alt indhold på denne hjemmeside stilles udelukkende til rådighed til markedsførings- og informationsformål. Det udgør ikke professionel, juridisk, finansiel, medicinsk eller nogen anden form for rådgivning. Vi giver ingen erklæringer eller garantier af nogen art vedrørende nøjagtigheden, fuldstændigheden eller egnetheden af oplysningerne. Enhver tillid til dette indhold sker udelukkende på egen risiko. Hjemmesiden påtager sig intet ansvar for tab eller skade, der opstår som følge af brugen af denne hjemmeside eller dens materialer.",
     // | Form
@@ -1908,6 +1971,9 @@ export const translations = {
     advantege2Text: "Krypto talletukset ja nostot eivät vaadi KYC-tarkistusta.",
     advantege3Title: "25% Suosittelubonus",
     advantege3Text: "Kutsu pelaajia ja ansaitse 25% kasinon tuotoista.",
+    footerTerms: "Käyttöehdot",
+    footerBonusTerms: "Bonuksen ehdot",
+    footerResponsibleGaming: "Vastuullisen pelaamisen käytäntö",
     footerText:
       "Kaikki tämän verkkosivuston sisältö tarjotaan ainoastaan markkinointi- ja tiedotustarkoituksiin. Se ei ole ammatillista, oikeudellista, taloudellista, lääketieteellistä tai minkään muunlaista neuvontaa. Emme anna mitään vakuutuksia tai takuita minkäänlaisista tietojen tarkkuudesta, täydellisyydestä tai soveltuvuudesta. Kaikki tähän sisältöön luottaminen tapahtuu täysin omalla vastuullasi. Sivusto ei ota vastuuta mistään menetyksistä tai vahingoista, jotka aiheutuvat tämän verkkosivuston tai sen materiaalien käytöstä.",
     // | Form
@@ -1959,6 +2025,9 @@ export const translations = {
       "Не е необходима KYC проверка за крипто депозити и тегления.",
     advantege3Title: "25% Бонус за препоръки",
     advantege3Text: "Поканете играчи и печелете 25% от приходите на казиното.",
+    footerTerms: "Общи условия",
+    footerBonusTerms: "Бонус общи условия",
+    footerResponsibleGaming: "Политика за отговорна игра",
     footerText:
       "Цялото съдържание на този уебсайт се предоставя единствено с маркетингова и информационна цел. То не представлява професионален, правен, финансов, медицински или какъвто и да е друг съвет. Не даваме никакви изявления или гаранции от какъвто и да е вид относно точността, пълнотата или пригодността на информацията. Всяко разчитане на това съдържание е изцяло на ваш собствен риск. Сайтът не носи отговорност за каквито и да било загуби или щети, произтичащи от използването на този уебсайт или неговите материали.",
     // | Form
@@ -2006,6 +2075,9 @@ export const translations = {
     advantege3Title: "25% Referral Bonus",
     advantege3Text:
       "Nodig spelers uit en verdien 25% van de inkomsten van het casino.",
+    footerTerms: "Algemene Voorwaarden",
+    footerBonusTerms: "Bonusvoorwaarden en condities",
+    footerResponsibleGaming: "Beleid voor Verantwoord Spelen",
     footerText:
       "Alle inhoud op deze website wordt uitsluitend verstrekt voor marketing- en informatieve doeleinden. Het vormt geen professioneel, juridisch, financieel, medisch of ander soort advies. Wij doen geen verklaringen of garanties van welke aard dan ook met betrekking tot de nauwkeurigheid, volledigheid of geschiktheid van de informatie. Elke vertrouwensrelatie met deze inhoud is volledig op eigen risico. De website aanvaardt geen aansprakelijkheid voor enig verlies of schade die voortvloeit uit het gebruik van deze website of de materialen ervan.",
     // | Form
@@ -2139,6 +2211,9 @@ export const translations = {
       "Верифікація KYC не потрібна для криптовалютних депозитів і виведень.",
     advantege3Title: "25% реферальний бонус",
     advantege3Text: "Запрошуйте гравців і отримуйте 25% від доходу казино.",
+    footerTerms: "Правила та умови",
+    footerBonusTerms: "Правила та умови бонусів",
+    footerResponsibleGaming: "Політика відповідальної гри",
     footerText:
       "Весь вміст цього вебсайту надається виключно з маркетинговою та інформаційною метою. Він не є професійною, юридичною, фінансовою, медичною або будь-якою іншою консультацією. Ми не надаємо жодних заяв чи гарантій будь-якого виду щодо точності, повноти або придатності інформації. Будь-яке покладання на цей вміст здійснюється виключно на ваш власний ризик. Сайт не несе відповідальності за будь-які втрати або збитки, що виникли внаслідок використання цього вебсайту або його матеріалів.",
     // | Form
@@ -2268,6 +2343,9 @@ export const translations = {
     advantege2Text: "加密货币存款和提现无需进行 KYC 验证。",
     advantege3Title: "25% 推荐奖励",
     advantege3Text: "邀请玩家并赚取赌场收入的 25%。",
+    footerTerms: "条款及条件",
+    footerBonusTerms: "奖金条款及条件",
+    footerResponsibleGaming: "负责任博彩政策",
     footerText:
       "本网站的所有内容仅供营销和信息用途。其不构成专业、法律、财务、医疗或任何其他类型的建议。我们不对信息的准确性、完整性或适用性作出任何形式的陈述或保证。任何对本内容的依赖均由您自行承担风险。本网站对因使用本网站或其材料而产生的任何损失或损害不承担任何责任。",
     // | Form
@@ -2362,6 +2440,9 @@ export const translations = {
       "لا حاجة للتحقق من الهوية KYC للإيداعات والسحوبات بالعملات الرقمية.",
     advantege3Title: "مكافأة إحالة 25%",
     advantege3Text: "قم بدعوة اللاعبين واكسب 25% من إيرادات الكازينو.",
+    footerTerms: "الشروط والأحكام",
+    footerBonusTerms: "شروط وأحكام المكافآت",
+    footerResponsibleGaming: "سياسة اللعب المسؤول",
     footerText:
       "يتم توفير جميع محتويات هذا الموقع الإلكتروني لأغراض التسويق والمعلومات فقط. ولا تشكل أي نوع من الاستشارات المهنية أو القانونية أو المالية أو الطبية أو أي نوع آخر من الاستشارات. نحن لا نقدم أي تعهدات أو ضمانات من أي نوع فيما يتعلق بدقة أو اكتمال أو ملاءمة المعلومات. أي اعتماد على هذا المحتوى يكون على مسؤوليتك الخاصة بالكامل. لا يتحمل الموقع أي مسؤولية عن أي خسارة أو ضرر ينشأ نتيجة استخدام هذا الموقع أو مواده.",
     // | Form
@@ -2492,6 +2573,9 @@ export const translations = {
       "Hakuna uthibitisho wa KYC unaohitajika kwa amana na uondoaji wa crypto.",
     advantege3Title: "Bonasi ya Rufaa 25%",
     advantege3Text: "Alika wachezaji na upate 25% ya mapato ya kasino.",
+    footerTerms: "Sheria na Masharti",
+    footerBonusTerms: "Masharti na Vigezo vya Bonasi",
+    footerResponsibleGaming: "Sera ya Michezo ya Kuwajibika",
     footerText:
       "Maudhui yote ya tovuti hii yanatolewa kwa madhumuni ya uuzaji na taarifa pekee. Hayajumuishi ushauri wa kitaalamu, kisheria, kifedha, kiafya au aina nyingine yoyote ya ushauri. Hatufanyi kauli wala dhamana za aina yoyote kuhusu usahihi, ukamilifu au ufanikaji wa taarifa. Utegemezi wowote wa maudhui haya ni kwa hatari yako mwenyewe. Tovuti haiwajibiki kwa hasara au uharibifu wowote unaotokana na matumizi ya tovuti hii au nyenzo zake.",
     // | Form
@@ -2622,6 +2706,9 @@ export const translations = {
       "Nta igenzura rya KYC risabwa ku kubitsa no kubikuza crypto.",
     advantege3Title: "25% bonus y'ubutumire",
     advantege3Text: "Tumira abakinyi maze ubone 25% by'inyungu za kazino.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Ibikubiye muri uru rubuga rwose bitangwa gusa hagamijwe kwamamaza no gutanga amakuru. Ntibisobanura inama z’umwuga, iz’amategeko, iz’imari, iz’ubuvuzi cyangwa izindi nama zose. Ntabwo dutanga amagambo cyangwa ingwate z’icyo ari cyo cyose ku bijyanye n’ukuri, kuzura cyangwa kuba bikwiye k’aya makuru. Kwishingikiriza kuri ibi bikubiye muri uru rubuga ni ku nshingano zawe bwite. Urubuga ntirushinzwe igihombo cyangwa ibyangiritse byose byaturuka ku gukoresha uru rubuga cyangwa ibikubiyemo.",
     // | Form
@@ -2753,6 +2840,9 @@ export const translations = {
     advantege3Title: "Bónas Tagartha 25%",
     advantege3Text:
       "Tabhair cuireadh do imreoirí agus tuille 25% d’ioncam an cheasaíne.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Cuirtear an t-ábhar ar fad ar an suíomh gréasáin seo ar fáil chun críocha margaíochta agus faisnéise amháin. Ní comhairle ghairmiúil, dhlíthiúil, airgeadais, leighis ná aon chineál eile comhairle é. Ní dhéanaimid aon ráitis ná barántais de chineál ar bith maidir le cruinneas, iomláine nó oiriúnacht na faisnéise. Tá aon muinín a chuirtear sa ábhar seo go hiomlán ar do riosca féin. Ní ghlacann an suíomh aon fhreagracht as aon chaillteanas nó damáiste a tharlaíonn mar thoradh ar úsáid an tsuímh seo nó a ábhair.",
     // | Form
@@ -2885,6 +2975,9 @@ export const translations = {
     advantege3Title: "25% Referral Bonus",
     advantege3Text:
       "Invitéiert Spiller a verdéngt 25% vum Casino sengem Akommes.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "De ganzen Inhalt vun dëser Websäit gëtt ausschliisslech fir Marketing- a Informatiounszwecker zur Verfügung gestallt. En stellt keng professionell, juristesch, finanziell, medezinesch oder aner Aart vu Berodung duer. Mir ginn keng Erklärungen oder Garantien iergendenger Aart iwwer d’Richtegkeet, Vollstännegkeet oder Eegnung vun den Informatiounen. All Vertrauen op dësen Inhalt geschitt ausschliisslech op eege Gefor. D’Websäit iwwerhëlt keng Verantwortung fir Verloschter oder Schied, déi aus der Notzung vun dëser Websäit oder hirem Material entstinn.",
     // | Form
@@ -2972,6 +3065,9 @@ export const translations = {
       "Ma hemmx bżonn verifika KYC għal depożiti u rtirar tal-kripto.",
     advantege3Title: "25% Bonus ta' Referral",
     advantege3Text: "Stieden plejers u aqla' 25% mid-dħul tal-casino.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Il-kontenut kollu ta’ dan il-websajt huwa pprovdut biss għal skopijiet ta’ marketing u informazzjoni. Ma jikkostitwixxix parir professjonali, legali, finanzjarju, mediku jew kwalunkwe tip ieħor ta’ parir. Ma nagħmlu l-ebda dikjarazzjoni jew garanzija ta’ kwalunkwe tip rigward l-eżattezza, il-kompletezza jew l-adegwatezza tal-informazzjoni. Kwalunkwe fiduċja f’dan il-kontenut hija kompletament fuq ir-riskju tiegħek. Is-sit ma jerfax responsabbiltà għal kwalunkwe telf jew ħsara li tirriżulta mill-użu ta’ dan il-websajt jew il-materjali tiegħu.",
     // | Form
@@ -3047,6 +3143,9 @@ export const translations = {
     advantege2Text: "ለክሪፕቶ ተቀማጭ እና ማውጫ KYC ማረጋገጫ አያስፈልግም።",
     advantege3Title: "25% ሪፈራል ቦነስ",
     advantege3Text: "ተጫዋቾችን ይጋብዙ እና 25% የካሲኖ ገቢ ያግኙ።",
+    footerTerms: "ውሎች እና ሁኔታዎች",
+    footerBonusTerms: "የቦኖስ መመሪያዎች እና ሁኔታዎች",
+    footerResponsibleGaming: "የኃላፊነት ግኝት ፖሊሲ",
     footerText:
       "በዚህ ድህረገጽ ላይ ያለው ሁሉም ይዘት ለገበያ እና ለመረጃ ብቻ የቀረበ ነው። ይህ የሙያዊ፣ የህጋዊ፣ የፋይናንስ፣ የሕክምና ወይም ሌላ ምንም ዓይነት ምክር አይደለም። ስለ መረጃው ትክክለኛነት፣ ሙሉነት ወይም ተገቢነት ምንም ዓይነት ዋስትና አንሰጥም። በዚህ ድህረገጽ ወይም በይዘቱ ላይ የሚያደርጉት ማንኛውም መተማመን በሙሉ በእርስዎ ራስ ኃላፊነት ነው።",
 
@@ -3107,6 +3206,9 @@ export const translations = {
       "Tewetaagisa KYC okukakasa ku crypto deposits n’okuggyayo ssente.",
     advantege3Title: "25% Referral Bonus",
     advantege3Text: "Yita abazannyi ofune 25% ku ssente za casino.",
+    footerTerms: "Amateeka n'Embeera",
+    footerBonusTerms: "Amateeka n'Embeera za Bonasi",
+    footerResponsibleGaming: "Polisi y'Okuzannya Obulungi",
     footerText:
       "Ebiri ku mukutu guno biweebwa lwa marketing n’okumanyisa byokka. Tebiri ku mutindo gwa buwabuzi bwa bya ssemateeka, bya ssente, bya ddagala oba byonna ebirala. Tetuwa garanti ku butuufu, okumaliriza oba okutuukana kw’ebiri mu muko. Okukozesa ebiri ku mukutu guno kubeera ku bulabe bwo.",
 
@@ -3163,6 +3265,9 @@ export const translations = {
       "Babu tabbatarwar KYC da ake buƙata don ajiya da cirewa na crypto.",
     advantege3Title: "Kyautar Kira 25%",
     advantege3Text: "Gayyaci 'yan wasa kuma sami 25% na kudin shiga casino.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Duk abubuwan da ke cikin wannan gidan yanar gizo an bayar da su ne don dalilan tallace-tallace da bayar da bayanai kawai. Ba ya wakiltar shawarar ƙwararru, ta doka, ta kuɗi, ta likita, ko kowane nau'i na shawarar. Ba mu bayar da tabbaci ko garanti na kowane irin abu game da daidaito, kamala, ko dacewa na bayanan. Duk abin da kaka dogara kan wannan abubuwan yana kan haɗarin ka kawai. Shafin ba ya ɗaukar alhakin kowane asara ko lalacewa da ka samu sakamakon amfani da wannan gidan yanar gizo ko kayan aikin sa.",
     // | Form
@@ -3311,6 +3416,9 @@ export const translations = {
       "Ko si ìfọwọ́sí KYC ti a nilo fun awọn ifipamọ ati yiyọkuro crypto.",
     advantege3Title: "Ẹbun Itọkasi 25%",
     advantege3Text: "Pe awọn oṣere ki o gba 25% ti owo-wiwọle kasino.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Gbogbo akoonu lori oju opo yii ni a pese fun awọn idi tita ati alaye nikan. Ko jẹ imọran alamọdaju, ofin, inawo, iṣoogun, tabi iru imọran eyikeyi miiran. A ko ṣe aṣoju tabi awọn onígbọwọ ti iru eyikeyi nipa deede, ipari, tabi dara fun alaye naa. Igbẹkẹle eyikeyi ti o gbe sori akoonu yii wa ni ewu rẹ nikan. Oju opo ko gba ojuse tabi ẹtọ fun eyikeyi padanu tabi ibajẹ ti o waye bi abajade lilo oju opo yii tabi awọn ohun elo rẹ.",
     // | Form
@@ -3453,6 +3561,9 @@ export const translations = {
     advantege2Text: "Achọghị nkwenye KYC maka ntinye na iwepu crypto.",
     advantege3Title: "Ụgwọ Ntụ 25%",
     advantege3Text: "Kpọọ ndị na-egwu egwu ma nweta 25% nke ego casino.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Ihe niile dị n'ebe a na-enye ya naanị maka ebumnuche ahia na ozi. Ọ bụghị ndụmọdụ ọkachamara, iwu, ego, ahụike, ma ọ bụ ụdị ndụmọdụ ọ bụla ọzọ. Anyị anaghị egosi ma ọ bụ na-enye ọ bụla nkwa nke ụdị ọ bụla gbasara izi ezi, ọpụrụiche, ma ọ bụ ịdị mma nke ozi ahụ. Ntụkwasị obi ọ bụla ị tụọ n'ihe ndị a dị naanị n'ihe ize ndụ gị. Saịtị anaghị anabata ọrụ ma ọ bụ ikike maka ihe niile furu efu ma ọ bụ mmebi nke nwetara ya n'ihi iji ebe a ma ọ bụ ihe ndị ya.",
     // | Form
@@ -3601,6 +3712,9 @@ export const translations = {
     advantege2Text: "Ehia KYC nsiesie biara mma crypto deposit ne withdrawal.",
     advantege3Title: "Referral Bonus 25%",
     advantege3Text: "Frɛ nnipa na nya casino asɛde a ɛyɛ 25%.",
+    footerTerms: "Terms and Conditions",
+    footerBonusTerms: "Bonus Terms and Conditions",
+    footerResponsibleGaming: "Responsible Gaming Policy",
     footerText:
       "Nsɛm a ɛwɔ website yi so wɔde ama marketing ne nsɛm nhyehyɛe nko aaaa. Ɛnyɛ osuafo, mmara, sika, anaa aboa mu nsɛm. Yɛrenyɛ adanse biara fa nsɛm no tenenee, mu pa, anaa ɛsɛ sɛ wɔde ho a ho. Fɛfɛ biara a wobetumi de nto nsɛm yi so, ɛwɔ wo ho danger mu. Site no gye ho mfatoɔ biara fa sika a wu anaa mfomso a aba saa website no anaa ne nnwuma no de aba.",
     // | Form
@@ -3755,6 +3869,9 @@ export const translations = {
     advantege2Text: "Engin KYC-staðfesting er nauðsynleg fyrir innborganir og úttektir í rafmynt.",
     advantege3Title: "25% tilvísunarbónus",
     advantege3Text: "Bjóddu spilurum og fáðu 25% af tekjum spilavítisins.",
+    footerTerms: "Skilmálar og skilyrði",
+    footerBonusTerms: "Skilmálar og skilyrði um bónusa",
+    footerResponsibleGaming: "Stefna um ábyrgð í fjárhættuspilum",
     footerText: "Allt efni á þessari vefsíðu er eingöngu veitt í markaðs- og upplýsingaskyni. Það telst ekki fagleg, lagaleg, fjárhagsleg, læknisfræðileg eða önnur ráðgjöf. Við veitum engar yfirlýsingar eða ábyrgðir af neinu tagi varðandi nákvæmni, heilleika eða hæfi upplýsinganna. Öll notkun þín á þessu efni er alfarið á þína eigin ábyrgð. Vefsíðan ber enga ábyrgð á tjóni eða skaða sem kann að hljótast af notkun þinni á vefsíðunni eða efni hennar.",
     signUpTitle: "Nýskráning",
     emailPlaceholder: "Netfang",
