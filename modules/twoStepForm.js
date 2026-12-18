@@ -213,7 +213,7 @@ export const settingInitialBonusValue = (currency) => {
     (entry) => entry.countryCurrency === currency,
   );
 
-  // Процент в подзаголовке: у валюты может быть свой (напр. ISK — 550%),
+  // Процент в подзаголовке: у валюты может быть свой,
   // иначе оставляем тот, что написан в переводе
   document.querySelectorAll(".two-step-bonus-percent").forEach((el) => {
     el.dataset.defaultPercent ??= el.textContent;
@@ -238,7 +238,7 @@ export const settingInitialBonusValue = (currency) => {
     });
   } else {
     document.querySelectorAll(".two-step-welcome-amount").forEach((el) => {
-      el.innerHTML = "4500";
+      el.innerHTML = "920";
     });
     document.querySelectorAll(".two-step-welcome-symbol").forEach((el) => {
       el.innerHTML = "€";
