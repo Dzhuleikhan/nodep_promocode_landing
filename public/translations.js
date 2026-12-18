@@ -32,7 +32,7 @@ export const translations = {
     minSymbols: "Minimum 6 characters",
     atLeast6Chars: "At least 6 characters",
     currency: "Currency",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >I agree to the terms</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >I agree to the terms</a></span>`,
     startPlaying: "Get Bonus",
     passwordPlaceholder: "Password",
     // | Terms
@@ -207,7 +207,7 @@ export const translations = {
     minSymbols: "Minimum 6 caractères",
     atLeast6Chars: "Au moins 6 caractères",
     currency: "Devise",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >J’accepte les conditions</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >J’accepte les conditions</a></span>`,
     startPlaying: "Obtenir le bonus",
     passwordPlaceholder: "Mot de passe",
     // | Terms
@@ -313,7 +313,7 @@ export const translations = {
     minSymbols: "Minim 6 caractere",
     atLeast6Chars: "Cel puțin 6 caractere",
     currency: "Monedă",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Sunt de acord cu termenii</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Sunt de acord cu termenii</a></span>`,
     startPlaying: "Obține bonusul",
     passwordPlaceholder: "Parolă",
     // | Terms
@@ -405,7 +405,7 @@ export const translations = {
     minSymbols: "Minimum 6 karakter",
     atLeast6Chars: "Legalább 6 karakter",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Elfogadom a feltételeket</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Elfogadom a feltételeket</a></span>`,
     startPlaying: "Bónusz igénylése",
     passwordPlaceholder: "Jelszó",
     // | Terms
@@ -480,7 +480,7 @@ export const translations = {
     minSymbols: "Minimum 6 znaków",
     atLeast6Chars: "Co najmniej 6 znaków",
     currency: "Waluta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Akceptuję warunki</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Akceptuję warunki</a></span>`,
     startPlaying: "Odbierz bonus",
     passwordPlaceholder: "Hasło",
     // | Terms
@@ -553,7 +553,7 @@ export const translations = {
     minSymbols: "Minimálně 6 znaků",
     atLeast6Chars: "Alespoň 6 znaků",
     currency: "Měna",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Souhlasím s podmínkami</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Souhlasím s podmínkami</a></span>`,
     startPlaying: "Získat bonus",
     passwordPlaceholder: "Heslo",
     // | Terms
@@ -636,7 +636,7 @@ export const translations = {
     minSymbols: "Minimum 6 karaktera",
     atLeast6Chars: "Najmanje 6 karaktera",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Slažem se sa uslovima</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Slažem se sa uslovima</a></span>`,
     startPlaying: "Uzmi bonus",
     passwordPlaceholder: "Lozinka",
     // | Terms
@@ -723,7 +723,7 @@ export const translations = {
     minSymbols: "Ελάχιστο 6 χαρακτήρες",
     atLeast6Chars: "Τουλάχιστον 6 χαρακτήρες",
     currency: "Νόμισμα",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Συμφωνώ με τους όρους</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Συμφωνώ με τους όρους</a></span>`,
     startPlaying: "Λάβετε το μπόνους",
     passwordPlaceholder: "Κωδικός πρόσβασης",
     // | Terms
@@ -808,7 +808,7 @@ export const translations = {
     minSymbols: "Minimum 6 tegn",
     atLeast6Chars: "Minst 6 tegn",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Jeg godtar vilkårene</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Jeg godtar vilkårene</a></span>`,
     startPlaying: "Få bonus",
     passwordPlaceholder: "Passord",
     // | Terms
@@ -894,7 +894,7 @@ export const translations = {
     minSymbols: "Minst 6 tecken",
     atLeast6Chars: "Minst 6 tecken",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Jag godkänner villkoren</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Jag godkänner villkoren</a></span>`,
     startPlaying: "Hämta bonus",
     passwordPlaceholder: "Lösenord",
     // | Terms
@@ -978,7 +978,7 @@ export const translations = {
     minSymbols: "Minimálne 6 znakov",
     atLeast6Chars: "Aspoň 6 znakov",
     currency: "Mena",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Súhlasím s podmienkami</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Súhlasím s podmienkami</a></span>`,
     startPlaying: "Získať bonus",
     passwordPlaceholder: "Heslo",
     // | Terms
@@ -1063,7 +1063,7 @@ export const translations = {
     minSymbols: "Минимум 6 символов",
     atLeast6Chars: "Не менее 6 символов",
     currency: "Валюта",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Я согласен с условиями</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Я согласен с условиями</a></span>`,
     startPlaying: "Получить бонус",
     passwordPlaceholder: "Пароль",
     // | Terms
@@ -1148,7 +1148,7 @@ export const translations = {
     minSymbols: "Mínimo 6 caracteres",
     atLeast6Chars: "Al menos 6 caracteres",
     currency: "Moneda",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Acepto los términos</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Acepto los términos</a></span>`,
     startPlaying: "Obtener bono",
     passwordPlaceholder: "Contraseña",
     // | Terms
@@ -1234,7 +1234,7 @@ export const translations = {
     minSymbols: "Mínimo de 6 caracteres",
     atLeast6Chars: "Pelo menos 6 caracteres",
     currency: "Moeda",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Concordo com os termos</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Concordo com os termos</a></span>`,
     startPlaying: "Obter bônus",
     passwordPlaceholder: "Senha",
     // | Terms
@@ -1320,7 +1320,7 @@ export const translations = {
     minSymbols: "Mindestens 6 Zeichen",
     atLeast6Chars: "Mindestens 6 Zeichen",
     currency: "Währung",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ich stimme den Bedingungen zu</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ich stimme den Bedingungen zu</a></span>`,
     startPlaying: "Bonus erhalten",
     passwordPlaceholder: "Passwort",
     // | Terms
@@ -1406,7 +1406,7 @@ export const translations = {
     minSymbols: "Minimo 6 caratteri",
     atLeast6Chars: "Almeno 6 caratteri",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Accetto i termini</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Accetto i termini</a></span>`,
     startPlaying: "Ottieni bonus",
     passwordPlaceholder: "Password",
     // | Terms
@@ -1490,7 +1490,7 @@ export const translations = {
     minSymbols: "Vähemalt 6 tähemärki",
     atLeast6Chars: "Vähemalt 6 tähemärki",
     currency: "Valuuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Nõustun tingimustega</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Nõustun tingimustega</a></span>`,
     startPlaying: "Võta boonus",
     passwordPlaceholder: "Parool",
     // | Terms
@@ -1576,7 +1576,7 @@ export const translations = {
     minSymbols: "Vismaz 6 rakstzīmes",
     atLeast6Chars: "Vismaz 6 rakstzīmes",
     currency: "Valūta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Es piekrītu noteikumiem</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Es piekrītu noteikumiem</a></span>`,
     startPlaying: "Saņemt bonusu",
     passwordPlaceholder: "Parole",
     // | Terms
@@ -1662,7 +1662,7 @@ export const translations = {
     minSymbols: "Mažiausiai 6 simboliai",
     atLeast6Chars: "Bent 6 simboliai",
     currency: "Valiuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Sutinku su sąlygomis</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Sutinku su sąlygomis</a></span>`,
     startPlaying: "Gauti bonusą",
     passwordPlaceholder: "Slaptažodis",
     // | Terms
@@ -1747,7 +1747,7 @@ export const translations = {
     minSymbols: "Najmanje 6 znakova",
     atLeast6Chars: "Najmanje 6 znakova",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Slažem se s uvjetima</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Slažem se s uvjetima</a></span>`,
     startPlaying: "Preuzmi bonus",
     passwordPlaceholder: "Lozinka",
     // | Terms
@@ -1832,7 +1832,7 @@ export const translations = {
     minSymbols: "Vähintään 6 merkkiä",
     atLeast6Chars: "Vähintään 6 merkkiä",
     currency: "Valuutta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Hyväksyn ehdot</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Hyväksyn ehdot</a></span>`,
     startPlaying: "Lunasta bonus",
     passwordPlaceholder: "Salasana",
     // | Terms
@@ -1917,7 +1917,7 @@ export const translations = {
     minSymbols: "Minimum 6 tegn",
     atLeast6Chars: "Mindst 6 tegn",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Jeg accepterer vilkårene</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Jeg accepterer vilkårene</a></span>`,
     startPlaying: "Få bonus",
     passwordPlaceholder: "Adgangskode",
     // | Terms
@@ -2003,7 +2003,7 @@ export const translations = {
     minSymbols: "Минимум 6 символа",
     atLeast6Chars: "Поне 6 символа",
     currency: "Валута",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Съгласявам се с условията</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Съгласявам се с условията</a></span>`,
     startPlaying: "Вземи бонус",
     passwordPlaceholder: "Парола",
     // | Terms
@@ -2087,7 +2087,7 @@ export const translations = {
     minSymbols: "Minimaal 6 tekens",
     atLeast6Chars: "Minimaal 6 tekens",
     currency: "Valuta",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ik ga akkoord met de voorwaarden</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ik ga akkoord met de voorwaarden</a></span>`,
     startPlaying: "Claim bonus",
     passwordPlaceholder: "Wachtwoord",
     // | Terms
@@ -2172,7 +2172,7 @@ export const translations = {
     minSymbols: "Мінімум 6 символів",
     atLeast6Chars: "Щонайменше 6 символів",
     currency: "Валюта",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Я погоджуюся з умовами</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Я погоджуюся з умовами</a></span>`,
     startPlaying: "Отримати бонус",
     passwordPlaceholder: "Пароль",
     // | Terms
@@ -2258,7 +2258,7 @@ export const translations = {
     minSymbols: "Angalau herufi 6",
     atLeast6Chars: "Angalau herufi 6",
     currency: "Sarafu",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Nakubali masharti</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Nakubali masharti</a></span>`,
     startPlaying: "Pata bonasi",
     passwordPlaceholder: "Nenosiri",
     // | Terms
@@ -2343,7 +2343,7 @@ export const translations = {
     minSymbols: "Nibura inyuguti 6",
     atLeast6Chars: "Nibura inyuguti 6",
     currency: "Ifaranga",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Nemera amategeko</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Nemera amategeko</a></span>`,
     startPlaying: "Fata bonasi",
     passwordPlaceholder: "Ijambo ry’ibanga",
     // | Terms
@@ -2428,7 +2428,7 @@ export const translations = {
     minSymbols: "6 أحرف على الأقل",
     atLeast6Chars: "6 أحرف على الأقل",
     currency: "العملة",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >أوافق على الشروط</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >أوافق على الشروط</a></span>`,
     startPlaying: "احصل على المكافأة",
     passwordPlaceholder: "كلمة المرور",
     // | Terms
@@ -2514,7 +2514,7 @@ export const translations = {
     minSymbols: "Ar a laghad 6 charachtar",
     atLeast6Chars: "Ar a laghad 6 charachtar",
     currency: "Airgeadra",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Aontaím leis na téarmaí</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Aontaím leis na téarmaí</a></span>`,
     startPlaying: "Faigh Bónas",
     passwordPlaceholder: "Pasfhocal",
     // | Terms
@@ -2585,7 +2585,7 @@ export const translations = {
     minSymbols: "至少 6 个字符",
     atLeast6Chars: "至少 6 个字符",
     currency: "货币",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >我同意条款</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >我同意条款</a></span>`,
     startPlaying: "领取奖金",
     passwordPlaceholder: "密码",
     // | Terms
@@ -2653,7 +2653,7 @@ export const translations = {
     minSymbols: "Minimum 6 Zeechen",
     atLeast6Chars: "Op d'mannst 6 Zeechen",
     currency: "Währung",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ech stëmmen de Konditiounen zou</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ech stëmmen de Konditiounen zou</a></span>`,
     startPlaying: "Bonus kréien",
     passwordPlaceholder: "Passwuert",
     // | Terms
@@ -2727,7 +2727,7 @@ export const translations = {
     minSymbols: "Minimu 6 karattri",
     atLeast6Chars: "Mill-inqas 6 karattri",
     currency: "Munita",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Naqbel mat-termini</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Naqbel mat-termini</a></span>`,
     startPlaying: "Ikseb Bonus",
     passwordPlaceholder: "Password",
     // | Terms
@@ -2816,7 +2816,7 @@ export const translations = {
 
     currency: "ገንዘብ አይነት",
 
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4">ውሎቹን እቀበላለሁ</a>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4">ውሎቹን እቀበላለሁ</a>`,
 
     startPlaying: "ጉርሻ ይውሰዱ",
     passwordPlaceholder: "የይለፍ ቃል",
@@ -2884,7 +2884,7 @@ export const translations = {
 
     currency: "Currency",
 
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4">Nzikiriza amateeka</a>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4">Nzikiriza amateeka</a>`,
 
     startPlaying: "Funa ekibonerezo",
     passwordPlaceholder: "Password",
@@ -2934,7 +2934,7 @@ export const translations = {
     minSymbols: "Mafi ƙaranci haruffa 6",
     atLeast6Chars: "Akalla haruffa 6",
     currency: "Kudin waje",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Na yarda da sharuɗɗa</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Na yarda da sharuɗɗa</a></span>`,
     startPlaying: "Samun Bonus",
     passwordPlaceholder: "Kalmar sirri",
     // | Terms
@@ -3091,7 +3091,7 @@ export const translations = {
     minSymbols: "O kere ju lẹta 6",
     atLeast6Chars: "O kere ju lẹta 6",
     currency: "Owo",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Mo gba awọn ofin</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Mo gba awọn ofin</a></span>`,
     startPlaying: "Gba Bonus",
     passwordPlaceholder: "Ọrọ igbaniwọle",
     // | Terms
@@ -3243,7 +3243,7 @@ export const translations = {
     minSymbols: "Opekata mpe mkpụrụedemede 6",
     atLeast6Chars: "Opekata mpe mkpụrụedemede 6",
     currency: "Ego",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ekwenyere m na usoro</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ekwenyere m na usoro</a></span>`,
     startPlaying: "Nweta Bonus",
     passwordPlaceholder: "Okwuntughe",
     // | Terms
@@ -3401,7 +3401,7 @@ export const translations = {
     minSymbols: "Nsɛmfua kakraa no ara 6",
     atLeast6Chars: "Nsɛmfua 6 anaa nea ɛboro so",
     currency: "Sika",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Mepene nsɛm no so</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Mepene nsɛm no so</a></span>`,
     startPlaying: "Nya Bonus",
     passwordPlaceholder: "Password",
     // | Terms
@@ -3563,7 +3563,7 @@ export const translations = {
     minSymbols: "Að lágmarki 6 stafir",
     atLeast6Chars: "Að minnsta kosti 6 stafir",
     currency: "Gjaldmiðill",
-    terms: `<a href="https://dev1.goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ég samþykki skilmálana</a></span>`,
+    terms: `<a href="https://goldbet.io/terms-and-conditions" class="text-[#000000] underline underline-offset-4" >Ég samþykki skilmálana</a></span>`,
     startPlaying: "Fá bónus",
     passwordPlaceholder: "Lykilorð",
     termsTitle1: "Skilmálar",
