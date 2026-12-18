@@ -207,7 +207,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "$",
     countryCurrencyFullName: "Colombian Peso",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/COP.svg",
-    amount: "4.17 MLN",
+    amount: "8,140,000",
     spins: "25FS",
   },
   {
@@ -216,7 +216,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "$",
     countryCurrencyFullName: "Argentine Peso",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/ARS.svg",
-    amount: "9 MLN",
+    amount: "2,282,000",
     spins: "25FS",
   },
   {
@@ -225,7 +225,8 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "AU$",
     countryCurrencyFullName: "Australian Dollar",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/AUD.svg",
-    amount: "7.000",
+    amount: "1,480",
+    percent: "100%",
     spins: "25FS",
   },
   {
@@ -234,7 +235,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "₼",
     countryCurrencyFullName: "Azerbaijani Manat",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/AZN.svg",
-    amount: "17.000",
+    amount: "3,400",
     spins: "25FS",
   },
   {
@@ -243,7 +244,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "৳",
     countryCurrencyFullName: "Bangladeshi Taka",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/BDT.svg",
-    amount: "1 MLN",
+    amount: "244,400",
     spins: "25FS",
   },
   {
@@ -252,7 +253,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "R$",
     countryCurrencyFullName: "Brazilian Real",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/BRL.svg",
-    amount: "54.000",
+    amount: "11,000",
     spins: "25FS",
   },
   {
@@ -261,7 +262,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "$",
     countryCurrencyFullName: "Canadian Dollar",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/CAD.svg",
-    amount: "6.500",
+    amount: "1,350",
     spins: "200FS",
   },
   {
@@ -270,7 +271,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "$",
     countryCurrencyFullName: "Chilean Peso",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/CLP.svg",
-    amount: "9 MLN",
+    amount: "1,886,800",
     spins: "25FS",
   },
   {
@@ -312,7 +313,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "€",
     countryCurrencyFullName: "Euro",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/EUR.svg",
-    amount: "4.500",
+    amount: "920",
     spins: "200FS",
   },
   {
@@ -321,7 +322,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "Rp",
     countryCurrencyFullName: "Indonesian Rupiah",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/IDR.svg",
-    amount: "150 MLN",
+    amount: "32,684,000",
     spins: "25FS",
   },
   {
@@ -330,7 +331,8 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "₹",
     countryCurrencyFullName: "Indian Rupee",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/INR.svg",
-    amount: "830.000",
+    amount: "83,000",
+    percent: "100%",
     spins: "25FS",
   },
   {
@@ -339,7 +341,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "с",
     countryCurrencyFullName: "Kyrgyzstani Som",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/KGS.svg",
-    amount: "850.000",
+    amount: "174,800",
     spins: "25FS",
   },
   {
@@ -348,7 +350,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "₸",
     countryCurrencyFullName: "Kazakhstani Tenge",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/KZT.svg",
-    amount: "4.7 MLN",
+    amount: "1,038,000",
     spins: "25FS",
   },
   {
@@ -357,7 +359,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "$",
     countryCurrencyFullName: "Mexican Peso",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/MXN.svg",
-    amount: "190.000",
+    amount: "38,000",
     spins: "25FS",
   },
   {
@@ -366,7 +368,8 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "NZ$",
     countryCurrencyFullName: "New Zealand Dollar",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/NZD.svg",
-    amount: "7.500",
+    amount: "1,610",
+    percent: "100%",
     spins: "25FS",
   },
   {
@@ -384,7 +387,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "฿",
     countryCurrencyFullName: "Thai Baht",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/THB.svg",
-    amount: "320.000",
+    amount: "66,000",
     spins: "25FS",
   },
   {
@@ -393,7 +396,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "₺",
     countryCurrencyFullName: "Turkish Lira",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/TRY.svg",
-    amount: "340.000",
+    amount: "79,000",
     spins: "25FS",
   },
   {
@@ -402,7 +405,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "₴",
     countryCurrencyFullName: "Ukrainian Hryvnia",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/UAH.svg",
-    amount: "400.000",
+    amount: "83,200",
     spins: "25FS",
   },
   {
@@ -425,7 +428,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "$",
     countryCurrencyFullName: "US Dollar",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/USD.svg",
-    amount: "5.000",
+    amount: "1,000",
     spins: "200FS",
   },
   {
@@ -434,7 +437,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "SO’M",
     countryCurrencyFullName: "Uzbekistani Som",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/UZS.svg",
-    amount: "127 MLN",
+    amount: "25,000,000",
     spins: "25FS",
   },
   // | New currencies
@@ -444,7 +447,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "lei",
     countryCurrencyFullName: "Romanian Leu",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/RON.svg",
-    amount: "24.000",
+    amount: "4,800",
     spins: "200FS",
   },
   {
@@ -453,7 +456,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "kr",
     countryCurrencyFullName: "Danish Krone",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/DKK.svg",
-    amount: "36.000",
+    amount: "7,200",
     spins: "200FS",
   },
   {
@@ -462,7 +465,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "Ft",
     countryCurrencyFullName: "Hungarian Forint",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/HUF.svg",
-    amount: "2 MLN",
+    amount: "402,000",
     spins: "200FS",
   },
   {
@@ -471,7 +474,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "Kč",
     countryCurrencyFullName: "Czech Koruna",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/CZK.svg",
-    amount: "120.000",
+    amount: "22,800",
     spins: "200FS",
   },
   {
@@ -480,7 +483,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "CHF",
     countryCurrencyFullName: "Swiss Franc",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/CHF.svg",
-    amount: "4.500",
+    amount: "900",
     spins: "200FS",
   },
   {
@@ -489,7 +492,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "zł",
     countryCurrencyFullName: "Polish Zloty",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/PLN.svg",
-    amount: "20.000",
+    amount: "4,100",
     spins: "200FS",
   },
   {
@@ -498,7 +501,7 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "kr",
     countryCurrencyFullName: "Norwegian krone",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/NOK.svg",
-    amount: "56.000",
+    amount: "11,100",
     spins: "200FS",
   },
   {
@@ -507,9 +510,9 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "kr",
     countryCurrencyFullName: "Icelandic krona",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/ISK.svg",
-    amount: "1.500.000",
+    amount: "120.000",
     spins: "200FS",
-    percent: "550%",
+    percent: "100%",
   },
   {
     countries: ["ZA", "NA", "LS", "SZ", "BW", "MZ", "AO", "MW", "ZM"],
@@ -517,7 +520,8 @@ export const countryCurrencyData = [
     countryCurrencySymbol: "R",
     countryCurrencyFullName: "South African Rand",
     countryCurrencyIcon: "https://3344112-img.b-cdn.net/currency_icons/ZAR.svg",
-    amount: "88.000",
+    amount: "18,000",
+    percent: "100%",
     spins: "200 FS",
     highrollerAmount: "3600",
   },
