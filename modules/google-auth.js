@@ -38,7 +38,7 @@ if (document.readyState === "complete") scheduleGsi();
 else window.addEventListener("load", scheduleGsi, { once: true });
 
 function handleCredentialResponse() {
-  goToRegister(`https://${newDomain}/api/register?env=prod&type=google&currency=${twoStepFormData.currency}${twoStepFormData.promocode ? "&promocode=" + twoStepFormData.promocode : ""}&lang=${twoStepFormData.lang}${cid ? "&cid=" + cid : ""}${partner ? "&partner=" + partner : ""}${offer ? "&offer=" + offer : ""}${getTestUserParams()}`);
+  goToRegister(`https://${newDomain}/api/register?env=prod&type=google&currency=${twoStepFormData.currency}${twoStepFormData.promocode ? "&promocode=" + twoStepFormData.promocode : ""}&lang=${localStorage.getItem("preferredLanguage") || twoStepFormData.lang}${cid ? "&cid=" + cid : ""}${partner ? "&partner=" + partner : ""}${offer ? "&offer=" + offer : ""}${getTestUserParams()}`);
 }
 
 addRegTestAction("Google", handleCredentialResponse);
