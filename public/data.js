@@ -2247,7 +2247,7 @@ export const cashBonusAmount = [
   { currency: "CZK", amount: 750 },
   { currency: "ZAR", amount: 600 },
   { currency: "SLL", amount: 135 },
-  { currency: "ISK", amount: 4100 },
+  { currency: "ISK", amount: 4200 },
 ];
 
 // Сумма cash-бонуса по валюте. Если валюты нет в списке — фолбэк на EUR.
