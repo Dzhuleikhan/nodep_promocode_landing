@@ -39,7 +39,7 @@ export function settingHeroBonusValues(currency) {
     (entry) => entry.countryCurrency === currency,
   );
 
-  // Процент берём из записи валюты, если он там задан (напр. ISK — 550%)
+  // Процент берём из записи валюты, если он там задан
   const percent =
     currencyEntry?.percent ??
     (exceptCurrenciesForPercent.includes(currency) ? "100%" : "200%");
@@ -59,7 +59,7 @@ export function settingHeroBonusValues(currency) {
     });
   } else {
     document.querySelectorAll(".bonus-total-amount").forEach((el) => {
-      el.innerHTML = "20.000";
+      el.innerHTML = "4,100";
     });
     document.querySelectorAll(".bonus-currency-symbol").forEach((el) => {
       el.innerHTML = "zł";
