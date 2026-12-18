@@ -115,9 +115,18 @@ function updateCurrentDomain() {
 }
 
 async function initLanguage() {
-  // язык уже выбран в geoLocation.js по браузеру
+  // язык уже выбран в geoLocation.js по ?lang= или браузеру
   changeLanguage(language);
   twoStepFormData.lang = localStorage.getItem("preferredLanguage");
+
+  // Шаблон heroSubtitle приходит с пустыми суммами — заполняем сразу, иначе
+  // игрок видит строку без цифр. Валюту уже выставил modalCurrency.js.
+  try {
+    settingInitialBonusValue(twoStepFormData.currency);
+    settingNodepBonus(twoStepFormData.currency);
+  } catch (error) {
+    console.error("Error setting initial bonus value:", error);
+  }
 
   setTimeout(() => {
     updateCurrentDomain();
