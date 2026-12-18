@@ -1,6 +1,6 @@
 import { translations } from "/public/translations";
 import { language } from "./geoLocation";
-import { settingInitialBonusValue } from "./twoStepForm";
+import { settingInitialBonusValue, twoStepFormData } from "./twoStepForm";
 import { setSpinAmount } from "./promocodeCheck";
 import { languageOptions } from "../public/data";
 import { updateTelInputLanguage } from "./itiTelInput";
@@ -118,8 +118,16 @@ function updateCurrentDomain() {
 }
 
 async function initLanguage() {
-  // язык уже выбран в geoLocation.js по браузеру
+  // язык уже выбран в geoLocation.js по ?lang= или браузеру
   changeLanguage(language);
+
+  // Шаблон heroSubtitle приходит с пустыми суммами — заполняем сразу, иначе
+  // игрок видит строку без цифр. Валюту уже выставил modalCurrency.js.
+  try {
+    settingInitialBonusValue(twoStepFormData.currency);
+  } catch (error) {
+    console.error("Error setting initial bonus value:", error);
+  }
 
   setTimeout(() => {
     updateCurrentDomain();
